@@ -92,9 +92,10 @@ performance assertions unjudged.
 
 ## Retrieval evaluation
 
-Reference reviewers labeled atomic facts from saved captures and a separate
-bounded review of public first-party sources. The scorer deduplicates facts
-and excludes ambiguous references and unjudged predictions from precision.
+Agent-assisted review labeled atomic facts from saved captures and a separate
+bounded review of public first-party sources. The labels are provisional
+pending human review. The scorer deduplicates facts and excludes ambiguous
+references and unjudged predictions from precision.
 **Precision** measures the fraction of judged predictions that match.
 **Recall** measures the fraction of eligible facts retrieved. **F1** combines
 precision and recall. Source support checks a claim against its evidence.

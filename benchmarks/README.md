@@ -39,7 +39,8 @@ auditable. The public pass read a bounded set of first-party pages outside
 the selected evidence. It adds facts supported by company guides,
 newsrooms, press kits and contact pages. A later public version of Linear's
 reached contact page also contains an address absent from its saved capture.
-The domain inventory lists the pages and historical data used.
+The published labels list supporting source URLs. The full page inventory
+stays in the local research archives.
 
 Reference labels were drafted from sources before reading the frozen
 predictions for this evaluation. Prior evaluation reports had already
@@ -87,9 +88,10 @@ for each metric.
 
 ## Stage measurements
 
-`stage_ledger.json` contains original proposals, targeted evidence IDs,
-and verification decisions. Discovery uses successful snapshots of any
-supporting source per fact. DOM retention is conditional on reaching a
+`stage_ledger.json` contains per-fact stage outcomes and evidence IDs.
+The local research archives retain the original proposals. The discovery
+stage counts a fact when it retrieves any supporting source. DOM retention
+is conditional on reaching a
 supporting source. The public Linear contact discrepancy is a capture-stage
 gap with unresolved timing or rendering. Historical prompt membership is
 known when the initial trace preserves a cited block or the targeted
