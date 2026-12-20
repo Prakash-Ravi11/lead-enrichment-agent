@@ -1,0 +1,1276 @@
+{
+  "cohorts": {
+    "assignment": {
+      "postman.com": [
+        {
+          "field": "overview",
+          "text": "Postman is an API platform for building and using APIs, simplifying each step of the API lifecycle and streamlining collaboration.",
+          "evidence_ids": [
+            "697458344ac9.e17"
+          ],
+          "reference_id": "postman.com/overview/api-platform",
+          "atom": "API platform for building and using APIs"
+        },
+        {
+          "field": "overview",
+          "text": "Postman is an API platform for building and using APIs, simplifying each step of the API lifecycle and streamlining collaboration.",
+          "evidence_ids": [
+            "697458344ac9.e17"
+          ],
+          "reference_id": "postman.com/overview/collaborate",
+          "atom": "API lifecycle collaboration"
+        },
+        {
+          "field": "overview",
+          "text": "Postman is an AI\u2011native platform that equips coding agents with context, skills, and security to develop, test, and ship APIs faster and with higher accuracy.",
+          "evidence_ids": [
+            "697458344ac9.e59",
+            "697458344ac9.e144"
+          ],
+          "reference_id": "postman.com/overview/api-platform",
+          "atom": "API platform for building and using APIs"
+        },
+        {
+          "field": "overview",
+          "text": "Postman is an AI\u2011native platform that equips coding agents with context, skills, and security to develop, test, and ship APIs faster and with higher accuracy.",
+          "evidence_ids": [
+            "697458344ac9.e59",
+            "697458344ac9.e144"
+          ],
+          "reference_id": "postman.com/overview/agent-context",
+          "atom": "Provide API context for AI agents"
+        },
+        {
+          "field": "overview",
+          "text": "Postman is an AI\u2011native platform that equips coding agents with context, skills, and security to develop, test, and ship APIs faster and with higher accuracy.",
+          "evidence_ids": [
+            "697458344ac9.e59",
+            "697458344ac9.e144"
+          ],
+          "reference_id": "postman.com/overview/test",
+          "atom": "Test APIs"
+        },
+        {
+          "field": "overview",
+          "text": "Postman is an AI\u2011native platform that equips coding agents with context, skills, and security to develop, test, and ship APIs faster and with higher accuracy.",
+          "evidence_ids": [
+            "697458344ac9.e59",
+            "697458344ac9.e144"
+          ],
+          "judgment": "unverifiable",
+          "atom": "Ships faster and with higher accuracy. The captured marketing copy makes the comparison without independent measurement."
+        },
+        {
+          "field": "audience",
+          "text": "Developers",
+          "evidence_ids": [
+            "697458344ac9.e19"
+          ],
+          "reference_id": "postman.com/audience/developer",
+          "atom": "Developers"
+        },
+        {
+          "field": "email",
+          "text": "info@postman.com",
+          "evidence_ids": [
+            "697458344ac9.e14"
+          ],
+          "email": "info@postman.com"
+        },
+        {
+          "field": "email",
+          "text": "info-jp@postman.com",
+          "evidence_ids": [
+            "697458344ac9.e15"
+          ],
+          "email": "info-jp@postman.com"
+        },
+        {
+          "field": "leadership",
+          "text": "Abhinav Asthana | CEO and co-founder",
+          "evidence_ids": [
+            "697458344ac9.e13"
+          ],
+          "person": "Abhinav Asthana",
+          "role": "CEO and co-founder"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/abhinavasthana",
+          "evidence_ids": [
+            "697458344ac9.e147"
+          ],
+          "person": "Abhinav Asthana",
+          "profile_url": "https://www.linkedin.com/in/abhinavasthana"
+        }
+      ],
+      "supabase.com": [
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/postgres",
+          "atom": "Full Postgres database per project"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/auth",
+          "atom": "Authentication"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/data-api",
+          "atom": "Data APIs"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/edge",
+          "atom": "Edge Functions"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/realtime",
+          "atom": "Realtime data"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/storage",
+          "atom": "Storage"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "reference_id": "supabase.com/overview/vector",
+          "atom": "Vector embeddings"
+        },
+        {
+          "field": "overview",
+          "text": "Supabase provides a Postgres\u2011based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start\u2011up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ],
+          "judgment": "unverifiable",
+          "atom": "Rapid project start-up. The summary does not specify a comparative benchmark."
+        },
+        {
+          "field": "audience",
+          "text": "Developers",
+          "evidence_ids": [
+            "d04c8c390f19.e29"
+          ],
+          "reference_id": "supabase.com/audience/developer",
+          "atom": "Developers building applications"
+        },
+        {
+          "field": "email",
+          "text": "privacy@supabase.com",
+          "evidence_ids": [
+            "d04c8c390f19.e86"
+          ],
+          "email": "privacy@supabase.com"
+        },
+        {
+          "field": "email",
+          "text": "help-events@supabase.com",
+          "evidence_ids": [
+            "d04c8c390f19.e87"
+          ],
+          "email": "help-events@supabase.com"
+        },
+        {
+          "field": "email",
+          "text": "legal@supabase.com",
+          "evidence_ids": [
+            "d04c8c390f19.e88"
+          ],
+          "email": "legal@supabase.com"
+        },
+        {
+          "field": "email",
+          "text": "abuse@supabase.com",
+          "evidence_ids": [
+            "d04c8c390f19.e89"
+          ],
+          "email": "abuse@supabase.com"
+        },
+        {
+          "field": "email",
+          "text": "security@supabase.com",
+          "evidence_ids": [
+            "d04c8c390f19.e90"
+          ],
+          "email": "security@supabase.com"
+        },
+        {
+          "field": "leadership",
+          "text": "Paul Copplestone | CEO and Co-Founder",
+          "evidence_ids": [
+            "d04c8c390f19.e107",
+            "d04c8c390f19.e103",
+            "d04c8c390f19.e124"
+          ],
+          "person": "Paul Copplestone",
+          "role": "CEO and Co-Founder"
+        }
+      ],
+      "vapi.ai": [
+        {
+          "field": "overview",
+          "text": "Vapi provides a unified platform for building advanced voice AI agents with orchestration, real-time monitoring, and enterprise\u2011grade configurability built for scale.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e1",
+            "0b97f1b95f1f.e12",
+            "0b97f1b95f1f.e11"
+          ],
+          "reference_id": "vapi.ai/overview/voice-platform",
+          "atom": "Voice AI agent building and deployment platform"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi provides a unified platform for building advanced voice AI agents with orchestration, real-time monitoring, and enterprise\u2011grade configurability built for scale.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e1",
+            "0b97f1b95f1f.e12",
+            "0b97f1b95f1f.e11"
+          ],
+          "reference_id": "vapi.ai/overview/orchestrate",
+          "atom": "Orchestration"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi provides a unified platform for building advanced voice AI agents with orchestration, real-time monitoring, and enterprise\u2011grade configurability built for scale.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e1",
+            "0b97f1b95f1f.e12",
+            "0b97f1b95f1f.e11"
+          ],
+          "reference_id": "vapi.ai/overview/monitor",
+          "atom": "Real-time monitoring"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi provides a unified platform for building advanced voice AI agents with orchestration, real-time monitoring, and enterprise\u2011grade configurability built for scale.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e1",
+            "0b97f1b95f1f.e12",
+            "0b97f1b95f1f.e11"
+          ],
+          "reference_id": "vapi.ai/overview/enterprise-config",
+          "atom": "Enterprise-grade configuration"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi offers a modular, API\u2011first voice platform with interchangeable models, voices, logic, and automatic model fallback for seamless integration and no vendor lock\u2011in.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e107",
+            "0b97f1b95f1f.e71",
+            "0b97f1b95f1f.e108"
+          ],
+          "reference_id": "vapi.ai/overview/voice-platform",
+          "atom": "Voice AI agent building and deployment platform"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi offers a modular, API\u2011first voice platform with interchangeable models, voices, logic, and automatic model fallback for seamless integration and no vendor lock\u2011in.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e107",
+            "0b97f1b95f1f.e71",
+            "0b97f1b95f1f.e108"
+          ],
+          "reference_id": "vapi.ai/overview/api-first",
+          "atom": "API-first agent platform"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi offers a modular, API\u2011first voice platform with interchangeable models, voices, logic, and automatic model fallback for seamless integration and no vendor lock\u2011in.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e107",
+            "0b97f1b95f1f.e71",
+            "0b97f1b95f1f.e108"
+          ],
+          "reference_id": "vapi.ai/overview/modular",
+          "atom": "Interchangeable models, voices, and logic without vendor lock-in"
+        },
+        {
+          "field": "overview",
+          "text": "Vapi offers a modular, API\u2011first voice platform with interchangeable models, voices, logic, and automatic model fallback for seamless integration and no vendor lock\u2011in.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e107",
+            "0b97f1b95f1f.e71",
+            "0b97f1b95f1f.e108"
+          ],
+          "reference_id": "vapi.ai/overview/fallback",
+          "atom": "Automatic model fallback"
+        },
+        {
+          "field": "audience",
+          "text": "Developers",
+          "evidence_ids": [
+            "0b97f1b95f1f.e90"
+          ],
+          "reference_id": "vapi.ai/audience/developer",
+          "atom": "Developers"
+        },
+        {
+          "field": "email",
+          "text": "support@vapi.ai",
+          "evidence_ids": [
+            "0b97f1b95f1f.e28"
+          ],
+          "email": "support@vapi.ai"
+        },
+        {
+          "field": "leadership",
+          "text": "Jordan Dearsley | CEO",
+          "evidence_ids": [
+            "0b97f1b95f1f.e213",
+            "0b97f1b95f1f.e209"
+          ],
+          "person": "Jordan Dearsley",
+          "role": "CEO"
+        }
+      ]
+    },
+    "frozen_blind": {
+      "stripe.com": [
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "reference_id": "stripe.com/overview/infrastructure",
+          "atom": "Programmable financial infrastructure"
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "The infrastructure helps businesses start and scale."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "Processes trillions of dollars annually, a first-party reported figure."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "More than 5 million customers, a first-party reported figure."
+        },
+        {
+          "field": "audience",
+          "text": "More than 5 million businesses build on Stripe.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "irrelevant",
+          "atom": "An installed-base count without any intended audience segment. The number itself is supported by the About page."
+        }
+      ],
+      "notion.com": [
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/workspace",
+          "atom": "All-in-one customizable workspace"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/tasks",
+          "atom": "Task lists"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/roadmaps",
+          "atom": "Product roadmaps"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/repository",
+          "atom": "Design repositories"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/blocks",
+          "atom": "Custom building blocks"
+        },
+        {
+          "field": "overview",
+          "text": "It serves as a shared brain for teams and agents, consolidating all context in one place.",
+          "evidence_ids": [
+            "548a7e693fd2.e7"
+          ],
+          "reference_id": "notion.com/overview/context",
+          "atom": "Shared team knowledge and AI context"
+        }
+      ],
+      "figma.com": [
+        {
+          "field": "overview",
+          "text": "Figma provides a single workspace for the entire product development process.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e1"
+          ],
+          "reference_id": "figma.com/overview/workspace",
+          "atom": "One workspace spanning product development"
+        },
+        {
+          "field": "overview",
+          "text": "Figma enables designers to turn ideas into apps, websites, and products.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e2"
+          ],
+          "reference_id": "figma.com/overview/design",
+          "atom": "Design apps, websites and digital products"
+        },
+        {
+          "field": "audience",
+          "text": "Enterprises",
+          "evidence_ids": [
+            "7d4f71e85a9b.e130"
+          ],
+          "reference_id": "figma.com/audience/enterprise",
+          "atom": "Enterprises"
+        },
+        {
+          "field": "email",
+          "text": "press@figma.com",
+          "evidence_ids": [
+            "7d4f71e85a9b.e22"
+          ],
+          "email": "press@figma.com"
+        }
+      ],
+      "cloudflare.com": [
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/global",
+          "atom": "Global network services platform"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/security",
+          "atom": "Improves Internet security"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/performance",
+          "atom": "Improves Internet performance"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/reliability",
+          "atom": "Improves Internet reliability"
+        },
+        {
+          "field": "overview",
+          "text": "It offers a composable, programmable SASE architecture to protect the workforce, AI agents, and infrastructure.",
+          "evidence_ids": [
+            "83f88fbbb77c.e58"
+          ],
+          "reference_id": "cloudflare.com/overview/sase",
+          "atom": "SASE protects workforce, agents, and infrastructure"
+        },
+        {
+          "field": "email",
+          "text": "press@cloudflare.com",
+          "evidence_ids": [
+            "83f88fbbb77c.e123"
+          ],
+          "email": "press@cloudflare.com"
+        }
+      ],
+      "linear.app": []
+    },
+    "offline_replay": {
+      "stripe.com": [
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "reference_id": "stripe.com/overview/infrastructure",
+          "atom": "Programmable financial infrastructure"
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "The infrastructure helps businesses start and scale."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "Processes trillions of dollars annually, a first-party reported figure."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "More than 5 million customers, a first-party reported figure."
+        },
+        {
+          "field": "audience",
+          "text": "Any business",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "reference_id": "stripe.com/audience/business",
+          "atom": "Businesses generally"
+        }
+      ],
+      "notion.com": [
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/workspace",
+          "atom": "All-in-one customizable workspace"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/tasks",
+          "atom": "Task lists"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/roadmaps",
+          "atom": "Product roadmaps"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/repository",
+          "atom": "Design repositories"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/blocks",
+          "atom": "Custom building blocks"
+        },
+        {
+          "field": "overview",
+          "text": "It serves as a shared brain for teams and agents, consolidating all context in one place.",
+          "evidence_ids": [
+            "548a7e693fd2.e7"
+          ],
+          "reference_id": "notion.com/overview/context",
+          "atom": "Shared team knowledge and AI context"
+        },
+        {
+          "field": "audience",
+          "text": "Team and agents",
+          "evidence_ids": [
+            "548a7e693fd2.e1"
+          ],
+          "reference_id": "notion.com/audience/team",
+          "atom": "Teams"
+        },
+        {
+          "field": "audience",
+          "text": "Team and agents",
+          "evidence_ids": [
+            "548a7e693fd2.e1"
+          ],
+          "reference_id": "notion.com/audience/agent",
+          "atom": "AI agents as workspace users"
+        }
+      ],
+      "figma.com": [
+        {
+          "field": "overview",
+          "text": "Figma provides a single workspace for the entire product development process.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e1"
+          ],
+          "reference_id": "figma.com/overview/workspace",
+          "atom": "One workspace spanning product development"
+        },
+        {
+          "field": "overview",
+          "text": "Figma enables designers to turn ideas into apps, websites, and products.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e2"
+          ],
+          "reference_id": "figma.com/overview/design",
+          "atom": "Design apps, websites and digital products"
+        },
+        {
+          "field": "audience",
+          "text": "Enterprises",
+          "evidence_ids": [
+            "7d4f71e85a9b.e130"
+          ],
+          "reference_id": "figma.com/audience/enterprise",
+          "atom": "Enterprises"
+        },
+        {
+          "field": "email",
+          "text": "press@figma.com",
+          "evidence_ids": [
+            "7d4f71e85a9b.e22"
+          ],
+          "email": "press@figma.com"
+        }
+      ],
+      "cloudflare.com": [
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/global",
+          "atom": "Global network services platform"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/security",
+          "atom": "Improves Internet security"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/performance",
+          "atom": "Improves Internet performance"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/reliability",
+          "atom": "Improves Internet reliability"
+        },
+        {
+          "field": "overview",
+          "text": "It offers a composable, programmable SASE architecture to protect the workforce, AI agents, and infrastructure.",
+          "evidence_ids": [
+            "83f88fbbb77c.e58"
+          ],
+          "reference_id": "cloudflare.com/overview/sase",
+          "atom": "SASE protects workforce, agents, and infrastructure"
+        },
+        {
+          "field": "email",
+          "text": "press@cloudflare.com",
+          "evidence_ids": [
+            "83f88fbbb77c.e123"
+          ],
+          "email": "press@cloudflare.com"
+        },
+        {
+          "field": "audience",
+          "text": "Businesses of all sizes around the world",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/audience/business",
+          "atom": "Businesses of all sizes"
+        }
+      ],
+      "linear.app": [
+        {
+          "field": "leadership",
+          "text": "Karri Saarinen | Co-founder, CEO",
+          "evidence_ids": [
+            "215288daa568.e2"
+          ],
+          "person": "Karri Saarinen",
+          "role": "Co-founder, CEO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/karrisaarinen/",
+          "evidence_ids": [
+            "215288daa568.e2"
+          ],
+          "person": "Karri Saarinen",
+          "profile_url": "https://www.linkedin.com/in/karrisaarinen/"
+        },
+        {
+          "field": "leadership",
+          "text": "Jori Lallo | Co-founder, CPO",
+          "evidence_ids": [
+            "215288daa568.e3"
+          ],
+          "person": "Jori Lallo",
+          "role": "Co-founder, CPO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/jorilallo/",
+          "evidence_ids": [
+            "215288daa568.e3"
+          ],
+          "person": "Jori Lallo",
+          "profile_url": "https://www.linkedin.com/in/jorilallo/"
+        },
+        {
+          "field": "leadership",
+          "text": "Tuomas Artman | Co-founder, CTO",
+          "evidence_ids": [
+            "215288daa568.e4"
+          ],
+          "person": "Tuomas Artman",
+          "role": "Co-founder, CTO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/tuomasartman/",
+          "evidence_ids": [
+            "215288daa568.e4"
+          ],
+          "person": "Tuomas Artman",
+          "profile_url": "https://www.linkedin.com/in/tuomasartman/"
+        },
+        {
+          "field": "leadership",
+          "text": "Cristina Cordova | COO",
+          "evidence_ids": [
+            "215288daa568.e5"
+          ],
+          "person": "Cristina Cordova",
+          "role": "COO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/cristinajcordova/",
+          "evidence_ids": [
+            "215288daa568.e5"
+          ],
+          "person": "Cristina Cordova",
+          "profile_url": "https://www.linkedin.com/in/cristinajcordova/"
+        }
+      ]
+    },
+    "corrected_offline_replay": {
+      "stripe.com": [
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "reference_id": "stripe.com/overview/infrastructure",
+          "atom": "Programmable financial infrastructure"
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "The infrastructure helps businesses start and scale."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "Processes trillions of dollars annually, a first-party reported figure."
+        },
+        {
+          "field": "overview",
+          "text": "Stripe is a technology company that builds programmable financial infrastructure to help any business start and scale, processing trillions of dollars annually for over 5\u202fmillion customers.",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "judgment": "supported_outside_reference",
+          "atom": "More than 5 million customers, a first-party reported figure."
+        },
+        {
+          "field": "overview",
+          "text": "You can accept payments, offer financial services and implement custom revenue models.",
+          "evidence_ids": [
+            "897f2f949f3b.e16"
+          ],
+          "atom": "Accept payments",
+          "reference_id": "stripe.com/overview/payments"
+        },
+        {
+          "field": "overview",
+          "text": "You can accept payments, offer financial services and implement custom revenue models.",
+          "evidence_ids": [
+            "897f2f949f3b.e16"
+          ],
+          "atom": "Offer financial services",
+          "reference_id": "stripe.com/overview/financial-services"
+        },
+        {
+          "field": "overview",
+          "text": "You can accept payments, offer financial services and implement custom revenue models.",
+          "evidence_ids": [
+            "897f2f949f3b.e16"
+          ],
+          "atom": "Implement custom revenue models",
+          "reference_id": "stripe.com/overview/revenue"
+        },
+        {
+          "field": "audience",
+          "text": "Any business",
+          "evidence_ids": [
+            "897f2f949f3b.e81"
+          ],
+          "reference_id": "stripe.com/audience/business",
+          "atom": "Businesses generally"
+        }
+      ],
+      "notion.com": [
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/workspace",
+          "atom": "All-in-one customizable workspace"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/tasks",
+          "atom": "Task lists"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/roadmaps",
+          "atom": "Product roadmaps"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/repository",
+          "atom": "Design repositories"
+        },
+        {
+          "field": "overview",
+          "text": "Notion blends workflow tools into an all\u2011in\u2011one workspace where users can create task lists, roadmaps, design repositories and custom pages from building blocks.",
+          "evidence_ids": [
+            "548a7e693fd2.e18"
+          ],
+          "reference_id": "notion.com/overview/blocks",
+          "atom": "Custom building blocks"
+        },
+        {
+          "field": "overview",
+          "text": "It serves as a shared brain for teams and agents, consolidating all context in one place.",
+          "evidence_ids": [
+            "548a7e693fd2.e7"
+          ],
+          "reference_id": "notion.com/overview/context",
+          "atom": "Shared team knowledge and AI context"
+        },
+        {
+          "field": "audience",
+          "text": "Team and agents",
+          "evidence_ids": [
+            "548a7e693fd2.e1"
+          ],
+          "reference_id": "notion.com/audience/team",
+          "atom": "Teams"
+        },
+        {
+          "field": "audience",
+          "text": "Team and agents",
+          "evidence_ids": [
+            "548a7e693fd2.e1"
+          ],
+          "reference_id": "notion.com/audience/agent",
+          "atom": "AI agents as workspace users"
+        }
+      ],
+      "figma.com": [
+        {
+          "field": "overview",
+          "text": "Figma provides a single workspace for the entire product development process.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e1"
+          ],
+          "reference_id": "figma.com/overview/workspace",
+          "atom": "One workspace spanning product development"
+        },
+        {
+          "field": "overview",
+          "text": "Figma enables designers to turn ideas into apps, websites, and products.",
+          "evidence_ids": [
+            "7d4f71e85a9b.e2"
+          ],
+          "reference_id": "figma.com/overview/design",
+          "atom": "Design apps, websites and digital products"
+        },
+        {
+          "field": "audience",
+          "text": "Enterprises",
+          "evidence_ids": [
+            "7d4f71e85a9b.e130"
+          ],
+          "reference_id": "figma.com/audience/enterprise",
+          "atom": "Enterprises"
+        },
+        {
+          "field": "email",
+          "text": "press@figma.com",
+          "evidence_ids": [
+            "7d4f71e85a9b.e22"
+          ],
+          "email": "press@figma.com"
+        },
+        {
+          "field": "leadership",
+          "text": "Kris Rasmussen | Chief Architect",
+          "evidence_ids": [
+            "7d4f71e85a9b.e251"
+          ],
+          "person": "Kris Rasmussen",
+          "role": "Chief Architect",
+          "judgment": "supported_outside_reference",
+          "atom": "Kris Rasmussen is documented as Chief Architect, outside the reference set's founder, C-suite and president scope."
+        },
+        {
+          "field": "leadership",
+          "text": "Dylan Field | CEO and Co-founder",
+          "evidence_ids": [
+            "7d4f71e85a9b.e205",
+            "7d4f71e85a9b.e206"
+          ],
+          "person": "Dylan Field",
+          "role": "CEO and Co-founder"
+        }
+      ],
+      "cloudflare.com": [
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/global",
+          "atom": "Global network services platform"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/security",
+          "atom": "Improves Internet security"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/performance",
+          "atom": "Improves Internet performance"
+        },
+        {
+          "field": "overview",
+          "text": "Cloudflare's global cloud platform provides network services that secure, accelerate, and increase reliability for businesses of all sizes worldwide.",
+          "evidence_ids": [
+            "83f88fbbb77c.e31"
+          ],
+          "reference_id": "cloudflare.com/overview/reliability",
+          "atom": "Improves Internet reliability"
+        },
+        {
+          "field": "overview",
+          "text": "It offers a composable, programmable SASE architecture to protect the workforce, AI agents, and infrastructure.",
+          "evidence_ids": [
+            "83f88fbbb77c.e58"
+          ],
+          "reference_id": "cloudflare.com/overview/sase",
+          "atom": "SASE protects workforce, agents, and infrastructure"
+        },
+        {
+          "field": "audience",
+          "text": "Startups and the world\u2019s largest enterprises and businesses of all sizes around the world",
+          "evidence_ids": [
+            "83f88fbbb77c.e4",
+            "83f88fbbb77c.e31"
+          ],
+          "atom": "Startups",
+          "reference_id": "cloudflare.com/audience/startup"
+        },
+        {
+          "field": "audience",
+          "text": "Startups and the world\u2019s largest enterprises and businesses of all sizes around the world",
+          "evidence_ids": [
+            "83f88fbbb77c.e4",
+            "83f88fbbb77c.e31"
+          ],
+          "atom": "the world\u2019s largest enterprises",
+          "reference_id": "cloudflare.com/audience/enterprise"
+        },
+        {
+          "field": "audience",
+          "text": "Startups and the world\u2019s largest enterprises and businesses of all sizes around the world",
+          "evidence_ids": [
+            "83f88fbbb77c.e4",
+            "83f88fbbb77c.e31"
+          ],
+          "atom": "businesses of all sizes around the world",
+          "reference_id": "cloudflare.com/audience/business"
+        },
+        {
+          "field": "email",
+          "text": "press@cloudflare.com",
+          "evidence_ids": [
+            "83f88fbbb77c.e123"
+          ],
+          "email": "press@cloudflare.com"
+        },
+        {
+          "field": "leadership",
+          "text": "Matthew Prince | CEO",
+          "evidence_ids": [
+            "83f88fbbb77c.e127"
+          ],
+          "person": "Matthew Prince",
+          "role": "CEO"
+        }
+      ],
+      "linear.app": [
+        {
+          "field": "leadership",
+          "text": "Karri Saarinen | Co-founder, CEO",
+          "evidence_ids": [
+            "215288daa568.e2"
+          ],
+          "person": "Karri Saarinen",
+          "role": "Co-founder, CEO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/karrisaarinen/",
+          "evidence_ids": [
+            "215288daa568.e2"
+          ],
+          "person": "Karri Saarinen",
+          "profile_url": "https://www.linkedin.com/in/karrisaarinen/"
+        },
+        {
+          "field": "leadership",
+          "text": "Jori Lallo | Co-founder, CPO",
+          "evidence_ids": [
+            "215288daa568.e3"
+          ],
+          "person": "Jori Lallo",
+          "role": "Co-founder, CPO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/jorilallo/",
+          "evidence_ids": [
+            "215288daa568.e3"
+          ],
+          "person": "Jori Lallo",
+          "profile_url": "https://www.linkedin.com/in/jorilallo/"
+        },
+        {
+          "field": "leadership",
+          "text": "Tuomas Artman | Co-founder, CTO",
+          "evidence_ids": [
+            "215288daa568.e4"
+          ],
+          "person": "Tuomas Artman",
+          "role": "Co-founder, CTO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/tuomasartman/",
+          "evidence_ids": [
+            "215288daa568.e4"
+          ],
+          "person": "Tuomas Artman",
+          "profile_url": "https://www.linkedin.com/in/tuomasartman/"
+        },
+        {
+          "field": "leadership",
+          "text": "Casey Bertenthal | Head of Sales",
+          "evidence_ids": [
+            "215288daa568.e7"
+          ],
+          "person": "Casey Bertenthal",
+          "role": "Head of Sales",
+          "judgment": "supported_outside_reference",
+          "atom": "Casey Bertenthal is documented as Head of Sales, outside the reference set's founder, C-suite and president scope."
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/casey-bertenthal/",
+          "evidence_ids": [
+            "215288daa568.e7"
+          ],
+          "person": "Casey Bertenthal",
+          "profile_url": "https://www.linkedin.com/in/casey-bertenthal/",
+          "judgment": "supported_outside_reference",
+          "atom": "Observed profile for Casey Bertenthal, a department head outside the reference leadership scope."
+        },
+        {
+          "field": "leadership",
+          "text": "Jamie Finnigan | Head of Security",
+          "evidence_ids": [
+            "215288daa568.e8"
+          ],
+          "person": "Jamie Finnigan",
+          "role": "Head of Security",
+          "judgment": "supported_outside_reference",
+          "atom": "Jamie Finnigan is documented as Head of Security, outside the reference set's founder, C-suite and president scope."
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/finnigja/",
+          "evidence_ids": [
+            "215288daa568.e8"
+          ],
+          "person": "Jamie Finnigan",
+          "profile_url": "https://www.linkedin.com/in/finnigja/",
+          "judgment": "supported_outside_reference",
+          "atom": "Observed profile for Jamie Finnigan, a department head outside the reference leadership scope."
+        },
+        {
+          "field": "leadership",
+          "text": "Cristina Cordova | COO",
+          "evidence_ids": [
+            "215288daa568.e5"
+          ],
+          "person": "Cristina Cordova",
+          "role": "COO"
+        },
+        {
+          "field": "linkedin",
+          "text": "https://www.linkedin.com/in/cristinajcordova/",
+          "evidence_ids": [
+            "215288daa568.e5"
+          ],
+          "person": "Cristina Cordova",
+          "profile_url": "https://www.linkedin.com/in/cristinajcordova/"
+        }
+      ]
+    }
+  }
+}

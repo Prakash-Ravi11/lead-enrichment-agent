@@ -1,0 +1,2035 @@
+{
+  "rows": {
+    "postman.com/overview/api-platform": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e17"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/overview/collaborate": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e17"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/overview/design": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected product block names these capabilities and teams. The saved proposal omitted them from their respective fields.",
+      "trace_evidence_ids": [
+        "697458344ac9.e144"
+      ]
+    },
+    "postman.com/overview/test": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/overview/document": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected product block names these capabilities and teams. The saved proposal omitted them from their respective fields.",
+      "trace_evidence_ids": [
+        "697458344ac9.e144"
+      ]
+    },
+    "postman.com/overview/monitor": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected product block names these capabilities and teams. The saved proposal omitted them from their respective fields.",
+      "trace_evidence_ids": [
+        "697458344ac9.e144"
+      ]
+    },
+    "postman.com/overview/govern": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected product block names these capabilities and teams. The saved proposal omitted them from their respective fields.",
+      "trace_evidence_ids": [
+        "697458344ac9.e144"
+      ]
+    },
+    "postman.com/overview/agent-context": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/overview/api-network": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/audience/developer": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/audience/team": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e144"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected product block names these capabilities and teams. The saved proposal omitted them from their respective fields.",
+      "trace_evidence_ids": [
+        "697458344ac9.e144"
+      ]
+    },
+    "postman.com/audience/enterprise": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/leadership/abhinav-ceo": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/leadership/abhinav-founder": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/leadership/ankit-cto": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/leadership/ankit-founder": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/leadership/abhijit-founder": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/email/general": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e14"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/email/japan": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "697458344ac9.e15"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/linkedin/abhijit": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/linkedin/ankit": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/linkedin/abhinav": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "postman.com/overview/environments": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/postgres": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e6",
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/auth": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/data-api": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/edge": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/realtime": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/storage": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/vector": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "d04c8c390f19.e5"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/open-source": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/self-host": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/audience/developer": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/leadership/paul-ceo": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/leadership/paul-founder": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/email/privacy": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/email/events": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/email/legal": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/email/abuse": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/email/security": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "supabase.com/overview/pitr": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/voice-platform": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/orchestrate": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/monitor": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/enterprise-config": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/telephony": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/api-first": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e71"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/modular": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e107"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/fallback": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e108"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/audience/developer": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e90"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/audience/nondeveloper": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e90"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected platform block distinguishes UI users from developers. Both the initial proposal and recovery omitted UI users.",
+      "trace_evidence_ids": [
+        "0b97f1b95f1f.e90"
+      ]
+    },
+    "vapi.ai/audience/enterprise": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The initial audience named enterprises and developers. The verifier rejected the compound claim for insufficient content overlap. Recovery returned developers.",
+      "trace_evidence_ids": [
+        "0b97f1b95f1f.e18",
+        "0b97f1b95f1f.e49",
+        "0b97f1b95f1f.e90"
+      ]
+    },
+    "vapi.ai/email/support": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "0b97f1b95f1f.e28"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/leadership/jordan-ceo": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "vapi.ai/overview/outbound": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/overview/infrastructure": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e81"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/overview/payments": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e14"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The initial and recovery overview candidates proposed payments. The verifier rejected both compound claims for insufficient content overlap.",
+      "trace_evidence_ids": [
+        "897f2f949f3b.e10",
+        "897f2f949f3b.e14",
+        "897f2f949f3b.e16"
+      ]
+    },
+    "stripe.com/overview/financial-services": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e14"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed financial services but the verifier rejected the combined claim despite a supporting first-party block.",
+      "trace_evidence_ids": [
+        "897f2f949f3b.e14",
+        "897f2f949f3b.e16"
+      ]
+    },
+    "stripe.com/overview/revenue": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/audience/business": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e81"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The selected About block explicitly identifies business, solo-founder and enterprise audiences. The recorded audience proposal returned an adoption count. The targeted request omitted the audience field.",
+      "trace_evidence_ids": [
+        "897f2f949f3b.e81"
+      ]
+    },
+    "stripe.com/audience/startup": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/audience/solo-founder": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e81"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The selected About block explicitly identifies business, solo-founder and enterprise audiences. The recorded audience proposal returned an adoption count. The targeted request omitted the audience field.",
+      "trace_evidence_ids": [
+        "897f2f949f3b.e81"
+      ]
+    },
+    "stripe.com/audience/enterprise": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e81"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The selected About block explicitly identifies business, solo-founder and enterprise audiences. The recorded audience proposal returned an adoption count. The targeted request omitted the audience field.",
+      "trace_evidence_ids": [
+        "897f2f949f3b.e81"
+      ]
+    },
+    "stripe.com/leadership/patrick-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/patrick-ceo": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/john-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/john-president": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/audience/platform": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "897f2f949f3b.e14"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/will-president": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/jeff-cmo": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/steffan-cfo": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/rob-chief-people": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "stripe.com/leadership/tyler-cro": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/workspace": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e18"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/tasks": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e18"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/roadmaps": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e18"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/repository": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e18"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/blocks": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e18"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/context": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e7",
+        "548a7e693fd2.e2"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/docs": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/meetings": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/overview/automate": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/audience/team": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e7",
+        "548a7e693fd2.e2"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected homepage heading names teams and agents. The overview used them, but the audience was empty. Recovery did not target that field.",
+      "trace_evidence_ids": [
+        "548a7e693fd2.e2",
+        "548a7e693fd2.e7"
+      ]
+    },
+    "notion.com/audience/agent": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "548a7e693fd2.e7",
+        "548a7e693fd2.e2"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial selected homepage heading names teams and agents. The overview used them, but the audience was empty. Recovery did not target that field.",
+      "trace_evidence_ids": [
+        "548a7e693fd2.e2",
+        "548a7e693fd2.e7"
+      ]
+    },
+    "notion.com/leadership/max-cto": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "notion.com/leadership/ivan-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/workspace": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "7d4f71e85a9b.e1"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/design": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "7d4f71e85a9b.e2"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/build": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/ai-context": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/whiteboard": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "7d4f71e85a9b.e203"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/slides": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/overview/prototype": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/enterprise": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/designer": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/developer": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/product-manager": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/collaborator": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/student": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/audience/educator": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/email/press": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "figma.com/leadership/dylan-ceo": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "7d4f71e85a9b.e205"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed Dylan Field as CEO and cofounder, citing the official newsroom byline. The verifier rejected the proposal as unsupported.",
+      "trace_evidence_ids": [
+        "7d4f71e85a9b.e205",
+        "7d4f71e85a9b.e206"
+      ]
+    },
+    "figma.com/leadership/dylan-founder": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "7d4f71e85a9b.e205"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed Dylan Field as CEO and cofounder, citing the official newsroom byline. The verifier rejected the proposal as unsupported.",
+      "trace_evidence_ids": [
+        "7d4f71e85a9b.e205",
+        "7d4f71e85a9b.e206"
+      ]
+    },
+    "figma.com/overview/tokens": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/global": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e31"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/security": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e31"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/performance": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e31"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/reliability": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e31"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/sase": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e58"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/ddos": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/overview/ai-deploy": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/audience/business": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e31"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The initial candidate named organizations of every size. The verifier rejected it on its weaker citation. The About page explicitly supports the segment.",
+      "trace_evidence_ids": [
+        "83f88fbbb77c.e5",
+        "83f88fbbb77c.e31"
+      ]
+    },
+    "cloudflare.com/audience/startup": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/audience/enterprise": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "83f88fbbb77c.e58"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted candidate named enterprises. The verifier rejected the compound claim for an uncited segment, although other captured blocks support it.",
+      "trace_evidence_ids": [
+        "83f88fbbb77c.e4",
+        "83f88fbbb77c.e29",
+        "83f88fbbb77c.e58"
+      ]
+    },
+    "cloudflare.com/audience/developer": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/email/press": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/leadership/matthew-ceo": {
+      "initial_source_reached": false,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "Both supporting headlines were captured only in recovery. The submitted schema omitted leadership and both headlines. No deterministic leadership proposal was recorded.",
+      "trace_evidence_ids": [
+        "83f88fbbb77c.e127",
+        "83f88fbbb77c.e164"
+      ]
+    },
+    "cloudflare.com/leadership/matthew-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/leadership/michelle-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/leadership/michelle-president": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/leadership/lee-founder": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "cloudflare.com/leadership/thomas-cfo": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/overview/product-development": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e1",
+        "215288daa568.e2"
+      ],
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The targeted overview request contained the homepage block and the company heading about product development. The parsed result recorded no overview candidate.",
+      "trace_evidence_ids": [
+        "215288daa568.e1",
+        "215288daa568.e2"
+      ]
+    },
+    "linear.app/overview/integrate": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/audience/team": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e2"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/leadership/karri-founder": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e2"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e2"
+      ]
+    },
+    "linear.app/leadership/karri-ceo": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e2"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e2"
+      ]
+    },
+    "linear.app/leadership/jori-founder": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e3"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e3"
+      ]
+    },
+    "linear.app/leadership/jori-cpo": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e3"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e3"
+      ]
+    },
+    "linear.app/leadership/tuomas-founder": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e4"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e4"
+      ]
+    },
+    "linear.app/leadership/tuomas-cto": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "prompt_evidence_ids": [
+        "215288daa568.e4"
+      ],
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The targeted model proposed both titles from the role card. The verifier logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "215288daa568.e4"
+      ]
+    },
+    "linear.app/leadership/cristina-coo": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/linkedin/karri": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [
+        "215288daa568.e2"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The observed profile was gated on accepting a role. Both correctly proposed roles failed verification.",
+      "trace_evidence_ids": [
+        "215288daa568.e2",
+        "215288daa568.p1"
+      ]
+    },
+    "linear.app/linkedin/jori": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [
+        "215288daa568.e3"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The observed profile was gated on accepting a role. Both correctly proposed roles failed verification.",
+      "trace_evidence_ids": [
+        "215288daa568.e3",
+        "215288daa568.p2"
+      ]
+    },
+    "linear.app/linkedin/tuomas": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [
+        "215288daa568.e4"
+      ],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The observed profile was gated on accepting a role. Both correctly proposed roles failed verification.",
+      "trace_evidence_ids": [
+        "215288daa568.e4",
+        "215288daa568.p3"
+      ]
+    },
+    "linear.app/linkedin/cristina": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": true,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "unknown",
+      "miss_reason": "Saved traces cannot isolate a causal stage.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/overview/issues": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/overview/projects": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/email/general": {
+      "initial_source_reached": true,
+      "source_reached": true,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "dom_capture",
+      "miss_reason": "The historical capture reached this URL but did not retain the later-reviewed public contact. A site change or rendered variant could explain the difference.",
+      "trace_evidence_ids": []
+    },
+    "linear.app/email/support": {
+      "initial_source_reached": false,
+      "source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "prompt_evidence_ids": [],
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "No successful historical snapshot reached a bounded public source for this fact. Historical availability is uncertain.",
+      "trace_evidence_ids": []
+    }
+  },
+  "ranking": {
+    "p_at_3": null,
+    "p_at_6": null,
+    "recall_at_6": null,
+    "mrr": null,
+    "reason": "Saved traces show attempted URLs and next-link choices. The original complete candidate order, including unchosen alternatives, was not retained."
+  }
+}

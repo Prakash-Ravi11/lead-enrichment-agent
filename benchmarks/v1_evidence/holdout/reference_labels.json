@@ -1,0 +1,1718 @@
+{
+  "review_date": "2026-12-19",
+  "labels": [
+    {
+      "id": "deere.com/overview/equipment",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Manufactures heavy equipment",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Manufactures heavy equipment"
+    },
+    {
+      "id": "deere.com/overview/agriculture",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Agricultural equipment and precision agriculture",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Agricultural equipment and precision agriculture"
+    },
+    {
+      "id": "deere.com/overview/turf",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Turf equipment",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Turf equipment"
+    },
+    {
+      "id": "deere.com/overview/construction",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Construction equipment",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Construction equipment"
+    },
+    {
+      "id": "deere.com/overview/forestry",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Forestry equipment",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Forestry equipment"
+    },
+    {
+      "id": "deere.com/overview/power",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Engines and drivetrain components",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Engines and drivetrain components"
+    },
+    {
+      "id": "deere.com/overview/financing",
+      "domain": "deere.com",
+      "field": "overview",
+      "fact": "Equipment financing",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Equipment financing"
+    },
+    {
+      "id": "deere.com/audience/agriculture",
+      "domain": "deere.com",
+      "field": "audience",
+      "fact": "Agricultural operators",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Agricultural operators"
+    },
+    {
+      "id": "deere.com/audience/turf",
+      "domain": "deere.com",
+      "field": "audience",
+      "fact": "Turf-management operators",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Turf-management operators"
+    },
+    {
+      "id": "deere.com/audience/construction",
+      "domain": "deere.com",
+      "field": "audience",
+      "fact": "Construction industry",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Construction industry"
+    },
+    {
+      "id": "deere.com/audience/forestry",
+      "domain": "deere.com",
+      "field": "audience",
+      "fact": "Forestry industry",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/assets/pdfs/common/our-company/deere-%26-company-at-a-glance.pdf#page=2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Forestry industry"
+    },
+    {
+      "id": "deere.com/leadership/may-ceo",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "John C. May \u2014 CEO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "John C. May",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "John C. May \u2014 CEO"
+    },
+    {
+      "id": "deere.com/leadership/campbell-president",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Ryan Campbell \u2014 President, Construction & Forestry Division and Power Systems",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Ryan Campbell",
+      "role": "President, Construction & Forestry Division and Power Systems",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ryan Campbell \u2014 President, Construction & Forestry Division and Power Systems"
+    },
+    {
+      "id": "deere.com/leadership/hindman-cto",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Jahmy Hindman \u2014 CTO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Jahmy Hindman",
+      "role": "CTO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jahmy Hindman \u2014 CTO"
+    },
+    {
+      "id": "deere.com/leadership/kovar-president",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Deanna Kovar \u2014 President, Worldwide Agriculture and Turf Production and Precision Agriculture",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Deanna Kovar",
+      "role": "President, Worldwide Agriculture and Turf Production and Precision Agriculture",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Deanna Kovar \u2014 President, Worldwide Agriculture and Turf Production and Precision Agriculture"
+    },
+    {
+      "id": "deere.com/leadership/norwood-cfo",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Brent Norwood \u2014 CFO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Brent Norwood",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Brent Norwood \u2014 CFO"
+    },
+    {
+      "id": "deere.com/leadership/pryor-cpo",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Felecia Pryor \u2014 Chief People Officer",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Felecia Pryor",
+      "role": "Chief People Officer",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Felecia Pryor \u2014 Chief People Officer"
+    },
+    {
+      "id": "deere.com/leadership/reed-president",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Cory Reed \u2014 President, Lifecycle Solutions, Supply Management, and Customer Success",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Cory Reed",
+      "role": "President, Lifecycle Solutions, Supply Management, and Customer Success",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Cory Reed \u2014 President, Lifecycle Solutions, Supply Management, and Customer Success"
+    },
+    {
+      "id": "deere.com/leadership/rose-president",
+      "domain": "deere.com",
+      "field": "leadership",
+      "fact": "Justin Rose \u2014 President, Worldwide Agriculture and Turf Small Agriculture and Turf Care",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Justin Rose",
+      "role": "President, Worldwide Agriculture and Turf Small Agriculture and Turf Care",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/explore-john-deere/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Justin Rose \u2014 President, Worldwide Agriculture and Turf Small Agriculture and Turf Care"
+    },
+    {
+      "id": "deere.com/email/media",
+      "domain": "deere.com",
+      "field": "email",
+      "fact": "publicrelations@johndeere.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "publicrelations@johndeere.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.deere.com/en-us/our-company/newsroom/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "publicrelations@johndeere.com"
+    },
+    {
+      "id": "wuxiapptec.com/overview/crdmo",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Global integrated contract research, development and manufacturing organization",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e17",
+          "original_id": "ec4c78331a788bd1f27e42c4254c9cea4353efbdc02658e4d87b67432648f548",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e27",
+          "original_id": "32073381e4d3607e4983252dab8eb538fad2cc9dcea0a1a37da7f1901a5dabf9",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Global integrated contract research, development and manufacturing organization"
+    },
+    {
+      "id": "wuxiapptec.com/overview/research",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Contract drug discovery and research",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e27",
+          "original_id": "32073381e4d3607e4983252dab8eb538fad2cc9dcea0a1a37da7f1901a5dabf9",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e18",
+          "original_id": "184f582937074015b3eac9ca2dc4b99465e05fff9bd2173657f1070f08ed2a23",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Contract drug discovery and research"
+    },
+    {
+      "id": "wuxiapptec.com/overview/development",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Pharmaceutical development services",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e27",
+          "original_id": "32073381e4d3607e4983252dab8eb538fad2cc9dcea0a1a37da7f1901a5dabf9",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e18",
+          "original_id": "184f582937074015b3eac9ca2dc4b99465e05fff9bd2173657f1070f08ed2a23",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Pharmaceutical development services"
+    },
+    {
+      "id": "wuxiapptec.com/overview/manufacturing",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Contract pharmaceutical manufacturing",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e27",
+          "original_id": "32073381e4d3607e4983252dab8eb538fad2cc9dcea0a1a37da7f1901a5dabf9",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e34",
+          "original_id": "cc3f9a9b05ef6ffcad112dbcf17513721d966ae4aafeba33eabf95d13efe764c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Contract pharmaceutical manufacturing"
+    },
+    {
+      "id": "wuxiapptec.com/overview/biology",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Standalone and integrated biology services",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e19",
+          "original_id": "3956981c4f0f5eb496e91655c04b9defd0eb87f652f20ac5c6d4811ffae0c429",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Standalone and integrated biology services"
+    },
+    {
+      "id": "wuxiapptec.com/overview/testing",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Life-cycle testing services",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e2",
+          "original_id": "a9969b9abdee732e1e103173bbceb666f26e44cf086727a892eff612a6e6b157",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Life-cycle testing services"
+    },
+    {
+      "id": "wuxiapptec.com/audience/pharma",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Pharmaceutical companies",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e17",
+          "original_id": "ec4c78331a788bd1f27e42c4254c9cea4353efbdc02658e4d87b67432648f548",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e34",
+          "original_id": "cc3f9a9b05ef6ffcad112dbcf17513721d966ae4aafeba33eabf95d13efe764c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Pharmaceutical companies"
+    },
+    {
+      "id": "wuxiapptec.com/audience/life-sciences",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Life-sciences organizations",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.e17",
+          "original_id": "ec4c78331a788bd1f27e42c4254c9cea4353efbdc02658e4d87b67432648f548",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e34",
+          "original_id": "cc3f9a9b05ef6ffcad112dbcf17513721d966ae4aafeba33eabf95d13efe764c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Life-sciences organizations"
+    },
+    {
+      "id": "wuxiapptec.com/email/general",
+      "domain": "wuxiapptec.com",
+      "field": "email",
+      "fact": "wuxiconcierge@wuxiapptec.com",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "wuxiconcierge@wuxiapptec.com",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/",
+          "evidence_id": "41cc3f9fed7c.m1",
+          "related_evidence_id": "41cc3f9fed7c.e13",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "wuxiconcierge@wuxiapptec.com"
+    },
+    {
+      "id": "wuxiapptec.com/email/media",
+      "domain": "wuxiapptec.com",
+      "field": "email",
+      "fact": "mediainquiries@wuxiapptec.com",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "mediainquiries@wuxiapptec.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/media-center",
+          "evidence_id": "41cc3f9fed7c.m2",
+          "related_evidence_id": "41cc3f9fed7c.e73",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "mediainquiries@wuxiapptec.com"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/ge-ceo",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Ge Li \u2014 CEO",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Ge Li",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e43",
+          "original_id": "7206a509ca6d19e3a435208198c01e40935eb56802e19e5d5b89b568a63e86a0",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/ceomessage",
+          "evidence_id": "41cc3f9fed7c.e64",
+          "original_id": "7e956f99766031b860b670420db262c1c8a7125dd64e84bb566d34387e6f5cb0",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e34",
+          "original_id": "cc3f9a9b05ef6ffcad112dbcf17513721d966ae4aafeba33eabf95d13efe764c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ge Li \u2014 CEO"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/chen-co-ceo",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Minzhang Chen \u2014 Co-CEO",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Minzhang Chen",
+      "role": "Co-CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e45",
+          "original_id": "fe71dff66008cf663914d46a4c25d5f0a31b56512746f680fcdf55610ddfd309",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Minzhang Chen \u2014 Co-CEO"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/yang-co-ceo",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Steve Yang \u2014 Co-CEO",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Steve Yang",
+      "role": "Co-CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e46",
+          "original_id": "85431bfeeeaf591b357e107f58dddc90f653af5470aab0496b51d48d6a7691f4",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Steve Yang \u2014 Co-CEO"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/zhang-coo",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Zhaohui Zhang \u2014 China Chief Operating Officer",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Zhaohui Zhang",
+      "role": "China Chief Operating Officer",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e47",
+          "original_id": "de4cc13d895a5a5da833c3fd20d29524a3a269105b5f1933e3af1e6c4d984ad1",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Zhaohui Zhang \u2014 China Chief Operating Officer"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/zhang-founder",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Zhaohui Zhang \u2014 Co-founder",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Zhaohui Zhang",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e47",
+          "original_id": "de4cc13d895a5a5da833c3fd20d29524a3a269105b5f1933e3af1e6c4d984ad1",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Zhaohui Zhang \u2014 Co-founder"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/shi-cfo",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Florence Shi \u2014 CFO",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Florence Shi",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e48",
+          "original_id": "66904e2ce5c9615d6785e23d1c93103b89c664613c798af2e66dac75b80fbce9",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Florence Shi \u2014 CFO"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/connell-president",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Richard Connell \u2014 US/EU President",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Richard Connell",
+      "role": "US\u2013EU President",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e51",
+          "original_id": "4d1f98febdffb8906fdd18dd37f11d8134fe0ace6feead6e44d6c788f49847bc",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Richard Connell \u2014 US/EU President"
+    },
+    {
+      "id": "wuxiapptec.com/leadership/ge-founder",
+      "domain": "wuxiapptec.com",
+      "field": "leadership",
+      "fact": "Ge Li \u2014 Co-founder",
+      "availability": "captured",
+      "eligibility": "ambiguous",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": "The saved sources establish leadership since the founding and mention four cofounders without explicitly naming him as one.",
+      "person": "Ge Li",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about/leadership",
+          "evidence_id": "41cc3f9fed7c.e43",
+          "original_id": "7206a509ca6d19e3a435208198c01e40935eb56802e19e5d5b89b568a63e86a0",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.wuxiapptec.com/about",
+          "evidence_id": "41cc3f9fed7c.e34",
+          "original_id": "cc3f9a9b05ef6ffcad112dbcf17513721d966ae4aafeba33eabf95d13efe764c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ge Li \u2014 Co-founder"
+    },
+    {
+      "id": "wuxiapptec.com/audience/biotech",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Biotechnology companies",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/services",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Biotechnology companies"
+    },
+    {
+      "id": "wuxiapptec.com/audience/device",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Medical device companies",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/services",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Medical device companies"
+    },
+    {
+      "id": "wuxiapptec.com/audience/startup",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Emerging biotech startups",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/about/frequently-asked-questions-about-wuxi-apptec",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Emerging biotech startups"
+    },
+    {
+      "id": "wuxiapptec.com/audience/multinational",
+      "domain": "wuxiapptec.com",
+      "field": "audience",
+      "fact": "Multinational pharmaceutical firms",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/about/frequently-asked-questions-about-wuxi-apptec",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Multinational pharmaceutical firms"
+    },
+    {
+      "id": "wuxiapptec.com/overview/bioanalysis",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Bioanalytical support",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/services",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Bioanalytical support"
+    },
+    {
+      "id": "wuxiapptec.com/overview/safety-assessment",
+      "domain": "wuxiapptec.com",
+      "field": "overview",
+      "fact": "Laboratory safety assessments",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.wuxiapptec.com/services",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Laboratory safety assessments"
+    },
+    {
+      "id": "inditex.com/overview/fashion-group",
+      "domain": "inditex.com",
+      "field": "overview",
+      "fact": "Multi-brand fashion group",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.inditex.com/itxcomweb/in/en/home",
+          "evidence_id": "d7bc10433c21.e2",
+          "original_id": "5c3f757c5ee2db10b49f51612869e33956a0032a92300245b72c9c5e8a75e9fb",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.inditex.com/itxcomweb/in/en/home",
+          "evidence_id": "d7bc10433c21.e7",
+          "original_id": "5dc96e20bb1e06785041bdd2688be268f1cec19504bca23844ae06503398033e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Multi-brand fashion group"
+    },
+    {
+      "id": "inditex.com/overview/apparel",
+      "domain": "inditex.com",
+      "field": "overview",
+      "fact": "Offers fashion clothing",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.inditex.com/itxcomweb/in/en/home",
+          "evidence_id": "d7bc10433c21.e7",
+          "original_id": "5dc96e20bb1e06785041bdd2688be268f1cec19504bca23844ae06503398033e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Offers fashion clothing"
+    },
+    {
+      "id": "inditex.com/audience/consumers",
+      "domain": "inditex.com",
+      "field": "audience",
+      "fact": "The general apparel-buying public",
+      "availability": "captured",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.inditex.com/itxcomweb/in/en/home",
+          "evidence_id": "d7bc10433c21.e7",
+          "original_id": "5dc96e20bb1e06785041bdd2688be268f1cec19504bca23844ae06503398033e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "The general apparel-buying public"
+    },
+    {
+      "id": "inditex.com/overview/online-retail",
+      "domain": "inditex.com",
+      "field": "overview",
+      "fact": "Sells fashion in stores and online",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/group/our-approach",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Sells fashion in stores and online"
+    },
+    {
+      "id": "inditex.com/overview/integrated-stock",
+      "domain": "inditex.com",
+      "field": "overview",
+      "fact": "Integrated store and online stock fulfilment",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/group/our-approach",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Integrated store and online stock fulfilment"
+    },
+    {
+      "id": "inditex.com/leadership/garcia-ceo",
+      "domain": "inditex.com",
+      "field": "leadership",
+      "fact": "\u00d3scar Garc\u00eda Maceiras \u2014 CEO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "\u00d3scar Garc\u00eda Maceiras",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/api/media/664abe54-8008-4bb7-9e2b-0ecb4dc014b2/05_BoDproceedingsreport2025.pdf?t=1773251268390#page=4",
+          "source_date": "2026-01-31"
+        }
+      ],
+      "evidence_summary": "\u00d3scar Garc\u00eda Maceiras \u2014 CEO"
+    },
+    {
+      "id": "inditex.com/leadership/ortega-founder",
+      "domain": "inditex.com",
+      "field": "leadership",
+      "fact": "Amancio Ortega Gaona \u2014 Founder",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Amancio Ortega Gaona",
+      "role": "Founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/api/media/664abe54-8008-4bb7-9e2b-0ecb4dc014b2/05_BoDproceedingsreport2025.pdf?t=1773251268390#page=4",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Amancio Ortega Gaona \u2014 Founder"
+    },
+    {
+      "id": "inditex.com/email/general",
+      "domain": "inditex.com",
+      "field": "email",
+      "fact": "inditexinfo@inditex.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "inditexinfo@inditex.com",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/info/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "inditexinfo@inditex.com"
+    },
+    {
+      "id": "inditex.com/email/investor",
+      "domain": "inditex.com",
+      "field": "email",
+      "fact": "ir@inditex.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "ir@inditex.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/info/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "ir@inditex.com"
+    },
+    {
+      "id": "inditex.com/email/shareholder",
+      "domain": "inditex.com",
+      "field": "email",
+      "fact": "accionistas@inditex.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "accionistas@inditex.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/info/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "accionistas@inditex.com"
+    },
+    {
+      "id": "inditex.com/email/media",
+      "domain": "inditex.com",
+      "field": "email",
+      "fact": "press@inditex.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "press@inditex.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.inditex.com/itxcomweb/es/en/info/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "press@inditex.com"
+    },
+    {
+      "id": "cn.ca/overview/rail-network",
+      "domain": "cn.ca",
+      "field": "overview",
+      "fact": "North American rail freight operator",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/our-services/rail/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "North American rail freight operator"
+    },
+    {
+      "id": "cn.ca/overview/supply-chain",
+      "domain": "cn.ca",
+      "field": "overview",
+      "fact": "End-to-end supply-chain logistics",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/our-services/rail/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "End-to-end supply-chain logistics"
+    },
+    {
+      "id": "cn.ca/overview/equipment-loading",
+      "domain": "cn.ca",
+      "field": "overview",
+      "fact": "Equipment and loading support",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/our-services/rail/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Equipment and loading support"
+    },
+    {
+      "id": "cn.ca/audience/small-business",
+      "domain": "cn.ca",
+      "field": "audience",
+      "fact": "Small business shippers",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/our-services/rail/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Small business shippers"
+    },
+    {
+      "id": "cn.ca/audience/major-shippers",
+      "domain": "cn.ca",
+      "field": "audience",
+      "fact": "Major shippers",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/our-services/rail/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Major shippers"
+    },
+    {
+      "id": "cn.ca/leadership/robinson-ceo",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Tracy Robinson \u2014 CEO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Tracy Robinson",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tracy Robinson \u2014 CEO"
+    },
+    {
+      "id": "cn.ca/leadership/robinson-president",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Tracy Robinson \u2014 President",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Tracy Robinson",
+      "role": "President",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tracy Robinson \u2014 President"
+    },
+    {
+      "id": "cn.ca/leadership/drysdale-cco",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Janet Drysdale \u2014 Chief Commercial Officer",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Janet Drysdale",
+      "role": "Chief Commercial Officer",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Janet Drysdale \u2014 Chief Commercial Officer"
+    },
+    {
+      "id": "cn.ca/leadership/houle-cfo",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Ghislain Houle \u2014 CFO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Ghislain Houle",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ghislain Houle \u2014 CFO"
+    },
+    {
+      "id": "cn.ca/leadership/ivaturi-cito",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Bhushan Ivaturi \u2014 Chief Information and Technology Officer",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Bhushan Ivaturi",
+      "role": "CITO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Bhushan Ivaturi \u2014 Chief Information and Technology Officer"
+    },
+    {
+      "id": "cn.ca/leadership/whitehead-coo",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Patrick Whitehead \u2014 COO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Patrick Whitehead",
+      "role": "COO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Patrick Whitehead \u2014 COO"
+    },
+    {
+      "id": "cn.ca/leadership/chouc-clo",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Olivier Chouc \u2014 Chief Legal Officer",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Olivier Chouc",
+      "role": "Chief Legal Officer",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Olivier Chouc \u2014 Chief Legal Officer"
+    },
+    {
+      "id": "cn.ca/leadership/girard-chro",
+      "domain": "cn.ca",
+      "field": "leadership",
+      "fact": "Jos\u00e9e Girard \u2014 Chief Human Resources Officer",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Jos\u00e9e Girard",
+      "role": "Chief Human Resources Officer",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/about-cn/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jos\u00e9e Girard \u2014 Chief Human Resources Officer"
+    },
+    {
+      "id": "cn.ca/email/intermodal",
+      "domain": "cn.ca",
+      "field": "email",
+      "fact": "serviceclientIM@cn.ca",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "serviceclientIM@cn.ca",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "serviceclientIM@cn.ca"
+    },
+    {
+      "id": "cn.ca/email/vendors",
+      "domain": "cn.ca",
+      "field": "email",
+      "fact": "P_SM_newvendor@cn.ca",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "P_SM_newvendor@cn.ca",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cn.ca/en/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "P_SM_newvendor@cn.ca"
+    },
+    {
+      "id": "ihcltata.com/overview/hotel-group",
+      "domain": "ihcltata.com",
+      "field": "overview",
+      "fact": "Multi-brand hospitality and hotel operator",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Multi-brand hospitality and hotel operator"
+    },
+    {
+      "id": "ihcltata.com/overview/luxury",
+      "domain": "ihcltata.com",
+      "field": "overview",
+      "fact": "Luxury hotels and boutique accommodation",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Luxury hotels and boutique accommodation"
+    },
+    {
+      "id": "ihcltata.com/overview/upscale",
+      "domain": "ihcltata.com",
+      "field": "overview",
+      "fact": "Upscale and full-service hotel brands",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Upscale and full-service hotel brands"
+    },
+    {
+      "id": "ihcltata.com/overview/wellness",
+      "domain": "ihcltata.com",
+      "field": "overview",
+      "fact": "Integrated wellness destinations",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Integrated wellness destinations"
+    },
+    {
+      "id": "ihcltata.com/audience/luxury",
+      "domain": "ihcltata.com",
+      "field": "audience",
+      "fact": "Travelers seeking luxury accommodation",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Travelers seeking luxury accommodation"
+    },
+    {
+      "id": "ihcltata.com/leadership/chhatwal-ceo",
+      "domain": "ihcltata.com",
+      "field": "leadership",
+      "fact": "Puneet Chhatwal \u2014 CEO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Puneet Chhatwal",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Puneet Chhatwal \u2014 CEO"
+    },
+    {
+      "id": "ihcltata.com/leadership/dalwani-cfo",
+      "domain": "ihcltata.com",
+      "field": "leadership",
+      "fact": "Ankur Dalwani \u2014 CFO",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Ankur Dalwani",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/leadership",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ankur Dalwani \u2014 CFO"
+    },
+    {
+      "id": "ihcltata.com/leadership/tata-founder",
+      "domain": "ihcltata.com",
+      "field": "leadership",
+      "fact": "Jamsetji Tata \u2014 Founder",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "person": "Jamsetji Tata",
+      "role": "Founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jamsetji Tata \u2014 Founder"
+    },
+    {
+      "id": "ihcltata.com/email/general",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "info@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "info@ihcltata.com",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "info@ihcltata.com"
+    },
+    {
+      "id": "ihcltata.com/email/development",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "development@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "development@ihcltata.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "development@ihcltata.com"
+    },
+    {
+      "id": "ihcltata.com/email/investor",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "investorrelations@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "investorrelations@ihcltata.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "investorrelations@ihcltata.com"
+    },
+    {
+      "id": "ihcltata.com/email/press-contact",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "kirti.dhingra@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "kirti.dhingra@ihcltata.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "kirti.dhingra@ihcltata.com"
+    },
+    {
+      "id": "ihcltata.com/email/reservations",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "reservations@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "reservations@ihcltata.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.ihcltata.com/contact-us",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "reservations@ihcltata.com"
+    },
+    {
+      "id": "ihcltata.com/email/corporate-media",
+      "domain": "ihcltata.com",
+      "field": "email",
+      "fact": "corpcomm@ihcltata.com",
+      "availability": "website_only",
+      "eligibility": "provisional",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "email": "corpcomm@ihcltata.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://ir.ihcltata.com/news/ihcl-and-oriental-hotels-limited-announce-merger/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "corpcomm@ihcltata.com"
+    }
+  ],
+  "provenance": "Source URLs, stable evidence IDs and normalized facts. Full excerpts remain in the local research archives."
+}

@@ -1,0 +1,1205 @@
+{
+  "rows": {
+    "deere.com/overview/equipment": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/agriculture": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/turf": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/construction": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/forestry": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/power": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/overview/financing": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/audience/agriculture": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/audience/turf": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/audience/construction": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/audience/forestry": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/may-ceo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/campbell-president": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/hindman-cto": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/kovar-president": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/norwood-cfo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/pryor-cpo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/reed-president": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/leadership/rose-president": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "deere.com/email/media": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/overview/crdmo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Matched in both initial and final output.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e17",
+        "41cc3f9fed7c.e27"
+      ]
+    },
+    "wuxiapptec.com/overview/research": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Matched in both initial and final output.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e27"
+      ]
+    },
+    "wuxiapptec.com/overview/development": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Matched in both initial and final output.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e27"
+      ]
+    },
+    "wuxiapptec.com/overview/manufacturing": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Matched in both initial and final output.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e27",
+        "41cc3f9fed7c.e34"
+      ]
+    },
+    "wuxiapptec.com/overview/biology": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The distinct biology capability is visible in the full DOM and outside both submitted prompts.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e19"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/overview/testing": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "Matched in both initial and final output.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e2"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e2"
+      ]
+    },
+    "wuxiapptec.com/audience/pharma": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The proposed biotech-service audience explicitly named pharmaceutical companies, but the verifier rejected the mixed segment and capability claim.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e17",
+        "41cc3f9fed7c.e34"
+      ]
+    },
+    "wuxiapptec.com/audience/life-sciences": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The model named life-science companies; the compound proposal failed the capability_not_intended_audience check.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e34"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e17",
+        "41cc3f9fed7c.e34"
+      ]
+    },
+    "wuxiapptec.com/email/general": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": true,
+      "miss_stage": "unknown",
+      "miss_reason": "The model selected the public business email observation.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.m1"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e13"
+      ]
+    },
+    "wuxiapptec.com/email/media": {
+      "source_reached": true,
+      "initial_source_reached": false,
+      "captured": true,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "recovery",
+      "miss_reason": "The Media Center yielded the additional media address during recovery. The logged recovery pass made no proposal for it.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.m2",
+        "41cc3f9fed7c.e73"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/leadership/ge-ceo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The explicit Ge Li CEO relation was rejected at first-pass resolution and again by targeted verification.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e43",
+        "41cc3f9fed7c.e34",
+        "41cc3f9fed7c.e64"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e43",
+        "41cc3f9fed7c.e34"
+      ]
+    },
+    "wuxiapptec.com/leadership/chen-co-ceo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The model correctly proposed the co-CEO role. Verification logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e45"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e45"
+      ]
+    },
+    "wuxiapptec.com/leadership/yang-co-ceo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": true,
+      "proposed_by_any_route": true,
+      "initial_verified": false,
+      "miss_stage": "verification",
+      "miss_reason": "The model correctly proposed the co-CEO role. Verification logged no_person_role_company_link.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e46"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e46"
+      ]
+    },
+    "wuxiapptec.com/leadership/zhang-coo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The explicit China COO biography block was outside both prompts.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e47"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/leadership/zhang-founder": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The explicit cofounder statement in the biography block was outside both prompts.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e47"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/leadership/shi-cfo": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The CFO biography block was outside both prompts.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e48"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/leadership/connell-president": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": true,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "llm_extraction",
+      "miss_reason": "The initial prompt contained the explicit U.S./EU president card, but the structured leadership response did not propose it.",
+      "trace_evidence_ids": [
+        "41cc3f9fed7c.e51"
+      ],
+      "prompt_evidence_ids": [
+        "41cc3f9fed7c.e51"
+      ]
+    },
+    "wuxiapptec.com/audience/biotech": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/audience/device": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/audience/startup": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/audience/multinational": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/overview/bioanalysis": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "wuxiapptec.com/overview/safety-assessment": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/overview/fashion-group": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The homepage retained this evidence. The initial selector had no output, and the targeted request selected a different block.",
+      "trace_evidence_ids": [
+        "d7bc10433c21.e2",
+        "d7bc10433c21.e7"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/overview/apparel": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The homepage retained this evidence. The initial selector had no output, and the targeted request selected a different block.",
+      "trace_evidence_ids": [
+        "d7bc10433c21.e7"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/audience/consumers": {
+      "source_reached": true,
+      "initial_source_reached": true,
+      "captured": true,
+      "prompt_sent": false,
+      "proposed_by_llm": false,
+      "proposed_by_any_route": false,
+      "initial_verified": false,
+      "miss_stage": "evidence_selection",
+      "miss_reason": "The homepage retained this evidence. The initial selector had no output, and the targeted request selected a different block.",
+      "trace_evidence_ids": [
+        "d7bc10433c21.e7"
+      ],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/overview/online-retail": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/overview/integrated-stock": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/leadership/garcia-ceo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/leadership/ortega-founder": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/email/general": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/email/investor": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/email/shareholder": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "inditex.com/email/media": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The supporting page was not among the successfully visited exact routes.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/overview/rail-network": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/overview/supply-chain": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/overview/equipment-loading": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/audience/small-business": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/audience/major-shippers": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/robinson-ceo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/robinson-president": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/drysdale-cco": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/houle-cfo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/ivaturi-cito": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/whitehead-coo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/chouc-clo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/leadership/girard-chro": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/email/intermodal": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "cn.ca/email/vendors": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/overview/hotel-group": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/overview/luxury": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/overview/upscale": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/overview/wellness": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/audience/luxury": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/leadership/chhatwal-ceo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/leadership/dalwani-cfo": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/leadership/tata-founder": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/general": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/development": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/investor": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/press-contact": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/reservations": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    },
+    "ihcltata.com/email/corporate-media": {
+      "source_reached": false,
+      "initial_source_reached": false,
+      "captured": false,
+      "prompt_sent": null,
+      "proposed_by_llm": null,
+      "proposed_by_any_route": null,
+      "initial_verified": false,
+      "miss_stage": "website_discovery",
+      "miss_reason": "The seed failed, so the independently reviewed supporting page was unreachable in this run.",
+      "trace_evidence_ids": [],
+      "prompt_evidence_ids": []
+    }
+  },
+  "ranking": {
+    "first_frontier": {
+      "p_at_3": {
+        "value": null,
+        "decisions_n": 0,
+        "total_decisions": 2
+      },
+      "p_at_6": {
+        "value": null,
+        "decisions_n": 0,
+        "total_decisions": 2
+      },
+      "recall_at_6": {
+        "value": 0.14285714285714285,
+        "decisions_n": 2,
+        "total_decisions": 2
+      },
+      "mrr": {
+        "value": 1,
+        "decisions_n": 1,
+        "total_decisions": 2
+      }
+    },
+    "subsequent_frontiers": {
+      "p_at_3": {
+        "value": null,
+        "decisions_n": 0,
+        "total_decisions": 8
+      },
+      "p_at_6": {
+        "value": null,
+        "decisions_n": 0,
+        "total_decisions": 8
+      },
+      "recall_at_6": {
+        "value": 0.1708333333333333,
+        "decisions_n": 8,
+        "total_decisions": 8
+      },
+      "mrr": {
+        "value": 1,
+        "decisions_n": 4,
+        "total_decisions": 8
+      }
+    },
+    "notes": [
+      "Rank only actual ordered logged candidates. P@k requires a judged first k. For bounded R@6, use the ranked candidates available up to six and remaining independently relevant pages, excluding the seed and previously attempted routes. A localized URL is a distinct route unless evidence confirms equivalence. An unreviewed candidate is unknown for ordinal precision and MRR. Empty frontiers are omitted."
+    ]
+  }
+}

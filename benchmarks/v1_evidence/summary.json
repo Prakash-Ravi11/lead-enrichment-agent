@@ -1,0 +1,704 @@
+{
+  "v1_source_fingerprint": "f0128fcb561ee935e3454acb07a63399a142458d5776fd2f678ac7330045ebdb",
+  "published_sample": {
+    "source_run_id": "run-3a1_gx9h",
+    "sha256": "d4161fbf66bbd81951482a513e3c51ca340565e48b4a3365962844361ce09c69",
+    "mean_coverage": 0.8333333333333334,
+    "complete_overviews": 2,
+    "populated_leadership_domains": 3,
+    "profiles": 1,
+    "historical_whole_claim_support": [
+      20,
+      20
+    ]
+  },
+  "v1_validation": {
+    "offline_tests": 238,
+    "production_lines": 8471
+  },
+  "assignment_timing": [
+    {
+      "version": "original",
+      "elapsed_seconds": 103.687,
+      "wait_seconds": 67.36,
+      "non_wait_elapsed_seconds": 36.327,
+      "unique_page_attempts": 17,
+      "groq_attempts": 5,
+      "groq_tokens": 11993
+    },
+    {
+      "version": "corrective",
+      "elapsed_seconds": 72.642,
+      "wait_seconds": 39.781,
+      "non_wait_elapsed_seconds": 32.861,
+      "unique_page_attempts": 17,
+      "groq_attempts": 4,
+      "groq_tokens": 10390
+    }
+  ],
+  "instrumented_run": {
+    "run_id": "run-cnfh79t0",
+    "source_sha256": "f698d0e73d38b869d0c93cb5cf548534dcdb48c1a6030bc26b0c89997f17c653",
+    "totals": {
+      "elapsed_seconds": 131.922252,
+      "rate_wait_seconds": 93.468,
+      "wait_percent": 70.85082204327442,
+      "elapsed_excluding_wait_seconds": 38.45425199999998,
+      "api_requests": 3,
+      "requests_with_reported_usage": 3,
+      "reported_tokens": 9912
+    },
+    "configuration": {
+      "page_limit": 6,
+      "reserved_recovery_pages": 2,
+      "api_request_limit": 2,
+      "recovery_api_limit": 2,
+      "domain_deadline_seconds": 120.0,
+      "navigation_timeout_ms": 30000,
+      "recovery_deadline_seconds": 120.0,
+      "provider_timeout_seconds": 30.0,
+      "max_evidence_chars": 10000,
+      "max_output_tokens": 2000,
+      "local_token_limit_per_minute": 8000,
+      "local_request_limit_per_minute": 10,
+      "headed": false
+    },
+    "domains": [
+      {
+        "domain": "postman.com",
+        "selection": {
+          "original_blocks": 144,
+          "selected_blocks": 26,
+          "original_characters": 79985,
+          "selected_characters": 9585,
+          "character_reduction_percent": 88.02,
+          "estimated_input_tokens": 3423,
+          "estimated_reserved_tokens": 5423,
+          "estimate_method": "o200k_harmony_with_framing_reserve"
+        },
+        "final_usage": {
+          "pages_attempted": 6,
+          "successful_pages": 6,
+          "navigation_attempts": 6,
+          "api_requests": 1,
+          "api_requests_with_reported_usage": 1,
+          "prompt_tokens": 3119,
+          "completion_tokens": 557,
+          "total_tokens": 3676,
+          "rate_wait_seconds": 0.0,
+          "duration_seconds": 18.187
+        },
+        "provider_wait": {
+          "local_pacing": 0.0,
+          "provider_limit_wait": 0.0,
+          "http_429_wait": 0.0
+        }
+      },
+      {
+        "domain": "supabase.com",
+        "selection": {
+          "original_blocks": 118,
+          "selected_blocks": 14,
+          "original_characters": 69537,
+          "selected_characters": 5828,
+          "character_reduction_percent": 91.62,
+          "estimated_input_tokens": 2442,
+          "estimated_reserved_tokens": 4442,
+          "estimate_method": "o200k_harmony_with_framing_reserve"
+        },
+        "final_usage": {
+          "pages_attempted": 6,
+          "successful_pages": 6,
+          "navigation_attempts": 6,
+          "api_requests": 1,
+          "api_requests_with_reported_usage": 1,
+          "prompt_tokens": 2200,
+          "completion_tokens": 381,
+          "total_tokens": 2581,
+          "rate_wait_seconds": 44.203,
+          "duration_seconds": 54.0
+        },
+        "provider_wait": {
+          "local_pacing": 44.203,
+          "provider_limit_wait": 0.0,
+          "http_429_wait": 0.0
+        }
+      },
+      {
+        "domain": "vapi.ai",
+        "selection": {
+          "original_blocks": 107,
+          "selected_blocks": 28,
+          "original_characters": 56928,
+          "selected_characters": 10000,
+          "character_reduction_percent": 82.43,
+          "estimated_input_tokens": 3553,
+          "estimated_reserved_tokens": 5553,
+          "estimate_method": "o200k_harmony_with_framing_reserve"
+        },
+        "final_usage": {
+          "pages_attempted": 6,
+          "successful_pages": 6,
+          "navigation_attempts": 6,
+          "api_requests": 1,
+          "api_requests_with_reported_usage": 1,
+          "prompt_tokens": 3236,
+          "completion_tokens": 419,
+          "total_tokens": 3655,
+          "rate_wait_seconds": 49.265,
+          "duration_seconds": 59.312
+        },
+        "provider_wait": {
+          "local_pacing": 38.37,
+          "provider_limit_wait": 10.895,
+          "http_429_wait": 0.0
+        }
+      }
+    ],
+    "wait_seconds_by_type": {
+      "local_pacing": 82.57300000000001,
+      "provider_limit_wait": 10.895,
+      "http_429_wait": 0.0
+    }
+  },
+  "holdout": {
+    "run_id": "run-t_7f22u2",
+    "configuration": {
+      "page_limit": 6,
+      "reserved_recovery_pages": 2,
+      "api_request_limit": 2,
+      "recovery_api_limit": 2,
+      "domain_deadline_seconds": 120,
+      "navigation_timeout_ms": 30000,
+      "recovery_deadline_seconds": 120,
+      "provider_timeout_seconds": 30,
+      "max_evidence_chars": 10000,
+      "max_output_tokens": 2000,
+      "local_token_limit_per_minute": 8000,
+      "local_request_limit_per_minute": 10,
+      "headed": false
+    },
+    "aggregate": {
+      "pages_attempted": 15,
+      "pages_retrieved": 12,
+      "captured_blocks": 89,
+      "api_requests": 3,
+      "prompt_tokens": 5255,
+      "completion_tokens": 779,
+      "total_tokens": 6034,
+      "wall_seconds": 50.611942,
+      "weighted_supported_coverage": 0.08,
+      "usable_records": [
+        1,
+        5
+      ],
+      "complete_overviews": [
+        1,
+        5
+      ],
+      "leadership_records": [
+        0,
+        5
+      ],
+      "quota_exhaustion_observed": false,
+      "unattempted_due_to_provider_quota": [],
+      "additional_expenditure": 0
+    },
+    "domains": {
+      "deere.com": {
+        "status": "blocked",
+        "confidence": 0,
+        "unique_pages_attempted": 1,
+        "successful_snapshots": 0,
+        "navigation_attempts": 1,
+        "navigation_seconds": 1.857061,
+        "dom_readiness_seconds": null,
+        "dom_extraction_seconds": null,
+        "provider_request_seconds": 0,
+        "local_pacing_seconds": 0,
+        "provider_limit_wait_seconds": 0,
+        "provider_http_429_wait_seconds": 0,
+        "provider_http_429_responses": 0,
+        "initial_verification_seconds": 0.003164,
+        "recovery_verification_seconds": 0,
+        "verification_seconds": 0.003164,
+        "elapsed_seconds": 9.907,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "api_attempts": 0,
+        "billed_amount": 0,
+        "billing_basis": "Confirmed Free Plan configuration and no quota exhaustion",
+        "captured_blocks": 0,
+        "capture_failures": [
+          [
+            "http",
+            403
+          ]
+        ],
+        "complete_overview": false,
+        "has_leadership": false,
+        "usable": false
+      },
+      "wuxiapptec.com": {
+        "status": "partial",
+        "confidence": 0.4,
+        "unique_pages_attempted": 6,
+        "successful_snapshots": 6,
+        "navigation_attempts": 6,
+        "navigation_seconds": 9.49924,
+        "dom_readiness_seconds": 2.653788,
+        "dom_extraction_seconds": 0.169244,
+        "provider_request_seconds": 3.080848,
+        "local_pacing_seconds": 0,
+        "provider_limit_wait_seconds": 0,
+        "provider_http_429_wait_seconds": 0,
+        "provider_http_429_responses": 0,
+        "initial_verification_seconds": 0.218534,
+        "recovery_verification_seconds": 0.401532,
+        "verification_seconds": 0.620066,
+        "elapsed_seconds": 19.828,
+        "prompt_tokens": 4737,
+        "completion_tokens": 734,
+        "api_attempts": 2,
+        "billed_amount": 0,
+        "billing_basis": "Confirmed Free Plan configuration and no quota exhaustion",
+        "captured_blocks": 78,
+        "capture_failures": [],
+        "complete_overview": true,
+        "has_leadership": false,
+        "usable": true
+      },
+      "inditex.com": {
+        "status": "failed",
+        "confidence": 0,
+        "unique_pages_attempted": 6,
+        "successful_snapshots": 6,
+        "navigation_attempts": 6,
+        "navigation_seconds": 10.977504,
+        "dom_readiness_seconds": 2.112439,
+        "dom_extraction_seconds": 0.238649,
+        "provider_request_seconds": 0.526113,
+        "local_pacing_seconds": 0,
+        "provider_limit_wait_seconds": 0,
+        "provider_http_429_wait_seconds": 0,
+        "provider_http_429_responses": 0,
+        "initial_verification_seconds": 0.005878,
+        "recovery_verification_seconds": 0.014525,
+        "verification_seconds": 0.020403,
+        "elapsed_seconds": 16.594,
+        "prompt_tokens": 518,
+        "completion_tokens": 45,
+        "api_attempts": 1,
+        "billed_amount": 0,
+        "billing_basis": "Confirmed Free Plan configuration and no quota exhaustion",
+        "captured_blocks": 11,
+        "capture_failures": [],
+        "complete_overview": false,
+        "has_leadership": false,
+        "usable": false
+      },
+      "cn.ca": {
+        "status": "blocked",
+        "confidence": 0,
+        "unique_pages_attempted": 1,
+        "successful_snapshots": 0,
+        "navigation_attempts": 1,
+        "navigation_seconds": null,
+        "dom_readiness_seconds": null,
+        "dom_extraction_seconds": null,
+        "provider_request_seconds": 0,
+        "local_pacing_seconds": 0,
+        "provider_limit_wait_seconds": 0,
+        "provider_http_429_wait_seconds": 0,
+        "provider_http_429_responses": 0,
+        "initial_verification_seconds": 0.002113,
+        "recovery_verification_seconds": 0,
+        "verification_seconds": 0.002113,
+        "elapsed_seconds": 0.187,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "api_attempts": 0,
+        "billed_amount": 0,
+        "billing_basis": "Confirmed Free Plan configuration and no quota exhaustion",
+        "captured_blocks": 0,
+        "capture_failures": [
+          [
+            "robots",
+            429
+          ]
+        ],
+        "complete_overview": false,
+        "has_leadership": false,
+        "usable": false
+      },
+      "ihcltata.com": {
+        "status": "blocked",
+        "confidence": 0,
+        "unique_pages_attempted": 1,
+        "successful_snapshots": 0,
+        "navigation_attempts": 1,
+        "navigation_seconds": 0.420105,
+        "dom_readiness_seconds": null,
+        "dom_extraction_seconds": null,
+        "provider_request_seconds": 0,
+        "local_pacing_seconds": 0,
+        "provider_limit_wait_seconds": 0,
+        "provider_http_429_wait_seconds": 0,
+        "provider_http_429_responses": 0,
+        "initial_verification_seconds": 0.003061,
+        "recovery_verification_seconds": 0,
+        "verification_seconds": 0.003061,
+        "elapsed_seconds": 1.234,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "api_attempts": 0,
+        "billed_amount": 0,
+        "billing_basis": "Confirmed Free Plan configuration and no quota exhaustion",
+        "captured_blocks": 0,
+        "capture_failures": [
+          [
+            "http",
+            403
+          ]
+        ],
+        "complete_overview": false,
+        "has_leadership": false,
+        "usable": false
+      }
+    },
+    "captured_references": 20,
+    "website_references": 83,
+    "discovery_or_access_misses": 63
+  },
+  "context_validator_diagnostic": {
+    "cases_per_condition": 5,
+    "order": [
+      "tp",
+      "fp",
+      "tn",
+      "fn"
+    ],
+    "context_removed": [
+      0,
+      1,
+      2,
+      2
+    ],
+    "context_preserved": [
+      2,
+      0,
+      3,
+      0
+    ],
+    "prior_error": "Reporting used incorrect rejection for both correct rejections of negatives and false negatives."
+  },
+  "retrieval_micro": {
+    "captured/assignment": {
+      "tp": 35,
+      "fp": 0,
+      "fn": 17,
+      "reference_n": 52,
+      "judged_prediction_n": 35,
+      "f1_denominator": 87,
+      "precision": 1.0,
+      "recall": 0.6730769230769231,
+      "f1": 0.8045977011494253,
+      "atomic_predictions": 39,
+      "unjudged_predictions": 2,
+      "ambiguous_references": 1,
+      "audit": {
+        "duplicate": 2,
+        "unverifiable": 2
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 2,
+          "tp": 2,
+          "fn": 0
+        },
+        "legal": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "privacy": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "security": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "specialist": {
+          "reference_n": 3,
+          "tp": 3,
+          "fn": 0
+        }
+      }
+    },
+    "captured/frozen_blind": {
+      "tp": 17,
+      "fp": 1,
+      "fn": 47,
+      "reference_n": 64,
+      "judged_prediction_n": 18,
+      "f1_denominator": 82,
+      "precision": 0.9444444444444444,
+      "recall": 0.265625,
+      "f1": 0.4146341463414634,
+      "atomic_predictions": 21,
+      "unjudged_predictions": 3,
+      "ambiguous_references": 0,
+      "audit": {
+        "supported_outside_reference": 3
+      },
+      "contacts_by_type": {
+        "specialist": {
+          "reference_n": 2,
+          "tp": 2,
+          "fn": 0
+        }
+      }
+    },
+    "captured/offline_replay": {
+      "tp": 32,
+      "fp": 0,
+      "fn": 32,
+      "reference_n": 64,
+      "judged_prediction_n": 32,
+      "f1_denominator": 96,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "atomic_predictions": 35,
+      "unjudged_predictions": 3,
+      "ambiguous_references": 0,
+      "audit": {
+        "supported_outside_reference": 3
+      },
+      "contacts_by_type": {
+        "specialist": {
+          "reference_n": 2,
+          "tp": 2,
+          "fn": 0
+        }
+      }
+    },
+    "captured/corrected_offline_replay": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 24,
+      "reference_n": 64,
+      "judged_prediction_n": 40,
+      "f1_denominator": 104,
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1": 0.7692307692307693,
+      "atomic_predictions": 48,
+      "unjudged_predictions": 8,
+      "ambiguous_references": 0,
+      "audit": {
+        "supported_outside_reference": 8
+      },
+      "contacts_by_type": {
+        "specialist": {
+          "reference_n": 2,
+          "tp": 2,
+          "fn": 0
+        }
+      }
+    },
+    "website/assignment": {
+      "tp": 35,
+      "fp": 0,
+      "fn": 20,
+      "reference_n": 55,
+      "judged_prediction_n": 35,
+      "f1_denominator": 90,
+      "precision": 1.0,
+      "recall": 0.6363636363636364,
+      "f1": 0.7777777777777778,
+      "atomic_predictions": 39,
+      "unjudged_predictions": 2,
+      "ambiguous_references": 1,
+      "audit": {
+        "duplicate": 2,
+        "unverifiable": 2
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 2,
+          "tp": 2,
+          "fn": 0
+        },
+        "legal": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "privacy": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "security": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "specialist": {
+          "reference_n": 3,
+          "tp": 3,
+          "fn": 0
+        }
+      }
+    },
+    "website/frozen_blind": {
+      "tp": 17,
+      "fp": 1,
+      "fn": 68,
+      "reference_n": 85,
+      "judged_prediction_n": 18,
+      "f1_denominator": 103,
+      "precision": 0.9444444444444444,
+      "recall": 0.2,
+      "f1": 0.3300970873786408,
+      "atomic_predictions": 21,
+      "unjudged_predictions": 3,
+      "ambiguous_references": 2,
+      "audit": {
+        "supported_outside_reference": 3
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 1,
+          "tp": 0,
+          "fn": 1
+        },
+        "specialist": {
+          "reference_n": 3,
+          "tp": 2,
+          "fn": 1
+        }
+      }
+    },
+    "website/offline_replay": {
+      "tp": 32,
+      "fp": 0,
+      "fn": 53,
+      "reference_n": 85,
+      "judged_prediction_n": 32,
+      "f1_denominator": 117,
+      "precision": 1.0,
+      "recall": 0.3764705882352941,
+      "f1": 0.5470085470085471,
+      "atomic_predictions": 35,
+      "unjudged_predictions": 3,
+      "ambiguous_references": 2,
+      "audit": {
+        "supported_outside_reference": 3
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 1,
+          "tp": 0,
+          "fn": 1
+        },
+        "specialist": {
+          "reference_n": 3,
+          "tp": 2,
+          "fn": 1
+        }
+      }
+    },
+    "website/corrected_offline_replay": {
+      "tp": 40,
+      "fp": 0,
+      "fn": 45,
+      "reference_n": 85,
+      "judged_prediction_n": 40,
+      "f1_denominator": 125,
+      "precision": 1.0,
+      "recall": 0.47058823529411764,
+      "f1": 0.64,
+      "atomic_predictions": 48,
+      "unjudged_predictions": 8,
+      "ambiguous_references": 2,
+      "audit": {
+        "supported_outside_reference": 8
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 1,
+          "tp": 0,
+          "fn": 1
+        },
+        "specialist": {
+          "reference_n": 3,
+          "tp": 2,
+          "fn": 1
+        }
+      }
+    },
+    "captured/holdout": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 14,
+      "reference_n": 20,
+      "judged_prediction_n": 6,
+      "f1_denominator": 26,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.46153846153846156,
+      "atomic_predictions": 7,
+      "unjudged_predictions": 1,
+      "ambiguous_references": 1,
+      "audit": {
+        "unverifiable": 1
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 1,
+          "tp": 1,
+          "fn": 0
+        },
+        "specialist": {
+          "reference_n": 1,
+          "tp": 0,
+          "fn": 1
+        }
+      }
+    },
+    "website/holdout": {
+      "tp": 6,
+      "fp": 0,
+      "fn": 77,
+      "reference_n": 83,
+      "judged_prediction_n": 6,
+      "f1_denominator": 89,
+      "precision": 1.0,
+      "recall": 0.07228915662650602,
+      "f1": 0.1348314606741573,
+      "atomic_predictions": 7,
+      "unjudged_predictions": 1,
+      "ambiguous_references": 1,
+      "audit": {
+        "unverifiable": 1
+      },
+      "contacts_by_type": {
+        "general": {
+          "reference_n": 3,
+          "tp": 1,
+          "fn": 2
+        },
+        "specialist": {
+          "reference_n": 12,
+          "tp": 0,
+          "fn": 12
+        }
+      }
+    }
+  }
+}

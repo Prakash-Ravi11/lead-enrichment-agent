@@ -1,0 +1,442 @@
+{
+  "domains": [
+    {
+      "domain": "postman.com",
+      "status": "completed",
+      "overview": {
+        "first": {
+          "text": "Postman is an API platform for building and using APIs, simplifying each step of the API lifecycle and streamlining collaboration.",
+          "evidence_ids": [
+            "697458344ac9.e17"
+          ]
+        },
+        "second": {
+          "text": "Postman is an AI‑native platform that equips coding agents with context, skills, and security to develop, test, and ship APIs faster and with higher accuracy.",
+          "evidence_ids": [
+            "697458344ac9.e59",
+            "697458344ac9.e144"
+          ]
+        }
+      },
+      "target_audience": {
+        "text": "Developers",
+        "evidence_ids": [
+          "697458344ac9.e19"
+        ]
+      },
+      "emails": [
+        {
+          "address": "info@postman.com",
+          "category": "general",
+          "evidence_id": "697458344ac9.e14"
+        },
+        {
+          "address": "info-jp@postman.com",
+          "category": "general",
+          "evidence_id": "697458344ac9.e15"
+        }
+      ],
+      "leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "title": "CEO and co-founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+          "evidence_ids": [
+            "697458344ac9.e13"
+          ],
+          "linkedin_evidence_id": "697458344ac9.e147"
+        }
+      ],
+      "confidence_score": 1.0,
+      "confidence_breakdown": {
+        "overview": {
+          "score": 1.0,
+          "reason": "2 of 2 overview sentences supported",
+          "weight": 0.2
+        },
+        "audience": {
+          "score": 1.0,
+          "reason": "Audience supported",
+          "weight": 0.2
+        },
+        "emails": {
+          "score": 1.0,
+          "reason": "Observed public email supported",
+          "weight": 0.2
+        },
+        "leadership": {
+          "score": 1.0,
+          "reason": "1 accepted person-role relationships",
+          "weight": 0.2
+        },
+        "linkedin": {
+          "score": 1.0,
+          "reason": "1 of 1 accepted leaders have corroborated personal profiles",
+          "weight": 0.2
+        }
+      },
+      "evidence": [
+        {
+          "evidence_id": "697458344ac9.e17",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+        },
+        {
+          "evidence_id": "697458344ac9.e59",
+          "source_url": "https://www.postman.com/product/",
+          "excerpt": "Postman is the AI-native platform for API engineering. Give your agents the skills, context, and security to go from development to production faster, with higher accuracy and fewer tokens. Chat with a Postman Expert The Postman platform as a wheel: the Postman core with CLI, Plugins, MCP and Skills at the centre, rings of teams and lifecycle stages (Develop, Design, Test, Mock…"
+        },
+        {
+          "evidence_id": "697458344ac9.e144",
+          "source_url": "https://www.postman.com/product/",
+          "excerpt": "Postman is the AI-native platform for API engineering. As autonomous agents write, test, and ship code at machine speed, APIs face machine-volume traffic that human-paced processes can’t absorb. Postman helps teams design, test, document, monitor, and govern APIs in one connected system. Its Context Graph, CLI, and MCP Server give agents the API context they lack, so generated …"
+        },
+        {
+          "evidence_id": "697458344ac9.e19",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "The Postman API Platform delivers high productivity for developers, great quality for APIs, and airtight governance for organizations across the world. Learn more about the Postman API Platform →"
+        },
+        {
+          "evidence_id": "697458344ac9.e14",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "One Market Plaza 1 Market Street Steuart Tower Suite 0800 San Francisco, CA 94105 +1 415 796 6470 info@postman.com"
+        },
+        {
+          "evidence_id": "697458344ac9.e15",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "Shin-Marunouchi Bldg 10th Floor 1-5-1 Marunouchi, Chiyoda-ku Tokyo 100-6510, Japan 〒100-6510東京都代田区丸の内1-5-1新丸の内ビルディング10F +81-3-6843-3777 info-jp@postman.com"
+        },
+        {
+          "evidence_id": "697458344ac9.e13",
+          "source_url": "https://www.postman.com/company/about-postman/",
+          "excerpt": "Postman started simply as a side project to solve a specific problem: Abhinav Asthana, Postman's CEO and co-founder, set out to create a tool that would simplify the API testing process. As the tool's usage quickly exploded, Abhinav recruited two of his former colleagues, Ankit Sobti and Abhijit Kane, to help him create Postman, Inc. Postman is now the world's leading API platf…"
+        },
+        {
+          "evidence_id": "697458344ac9.e147",
+          "source_url": "https://www.postman.com/company/press-media/",
+          "excerpt": "CEO/Co-Founder Abhinav is a developer and entrepreneur who began his career at Yahoo. He started Postman as a side project as he grappled with the complexity of connecting disparate pieces of software via APIs. Existing API tools were primitive, especially when it came to testing and debugging. This inspired Abhinav to create the free Postman app, which quickly drew 500,000 dev…"
+        }
+      ],
+      "issues": [],
+      "usage": {
+        "pages_attempted": 5,
+        "successful_pages": 5,
+        "navigation_attempts": 5,
+        "api_requests": 1,
+        "api_requests_with_reported_usage": 1,
+        "prompt_tokens": 3069,
+        "completion_tokens": 342,
+        "total_tokens": 3411,
+        "rate_wait_seconds": 0.0,
+        "duration_seconds": 15.812,
+        "active_seconds": 15.812
+      }
+    },
+    {
+      "domain": "supabase.com",
+      "status": "partial",
+      "overview": {
+        "first": {
+          "text": "Supabase provides a Postgres‑based backend with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings for rapid project start‑up.",
+          "evidence_ids": [
+            "d04c8c390f19.e5"
+          ]
+        },
+        "second": null
+      },
+      "target_audience": {
+        "text": "Developers",
+        "evidence_ids": [
+          "d04c8c390f19.e29"
+        ]
+      },
+      "emails": [
+        {
+          "address": "privacy@supabase.com",
+          "category": "privacy",
+          "evidence_id": "d04c8c390f19.e86"
+        },
+        {
+          "address": "help-events@supabase.com",
+          "category": "events",
+          "evidence_id": "d04c8c390f19.e87"
+        },
+        {
+          "address": "legal@supabase.com",
+          "category": "legal",
+          "evidence_id": "d04c8c390f19.e88"
+        },
+        {
+          "address": "abuse@supabase.com",
+          "category": "abuse",
+          "evidence_id": "d04c8c390f19.e89"
+        },
+        {
+          "address": "security@supabase.com",
+          "category": "security",
+          "evidence_id": "d04c8c390f19.e90"
+        }
+      ],
+      "leadership": [
+        {
+          "name": "Paul Copplestone",
+          "title": "CEO and Co-Founder",
+          "linkedin_url": null,
+          "evidence_ids": [
+            "d04c8c390f19.e107",
+            "d04c8c390f19.e103",
+            "d04c8c390f19.e124"
+          ],
+          "linkedin_evidence_id": null
+        }
+      ],
+      "confidence_score": 0.7,
+      "confidence_breakdown": {
+        "overview": {
+          "score": 0.5,
+          "reason": "1 of 2 overview sentences supported",
+          "weight": 0.2
+        },
+        "audience": {
+          "score": 1.0,
+          "reason": "Audience supported",
+          "weight": 0.2
+        },
+        "emails": {
+          "score": 1.0,
+          "reason": "Observed public email supported",
+          "weight": 0.2
+        },
+        "leadership": {
+          "score": 1.0,
+          "reason": "1 accepted person-role relationships",
+          "weight": 0.2
+        },
+        "linkedin": {
+          "score": 0.0,
+          "reason": "0 of 1 accepted leaders have corroborated personal profiles",
+          "weight": 0.2
+        }
+      },
+      "evidence": [
+        {
+          "evidence_id": "d04c8c390f19.e5",
+          "source_url": "https://supabase.com/",
+          "excerpt": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings. Start your project Request a demo"
+        },
+        {
+          "evidence_id": "d04c8c390f19.e29",
+          "source_url": "https://supabase.com/",
+          "excerpt": "Supabase is built in the open because we believe great developer tools should be transparent, inspectable, and owned by the community. Read, contribute, self-host. You're never locked in, and always in control. View on GitHub"
+        },
+        {
+          "evidence_id": "d04c8c390f19.e86",
+          "source_url": "https://supabase.com/contact-us",
+          "excerpt": "privacy@supabase.com For questions about personal data, data subject rights requests, GDPR/CCPA inquiries, or how Supabase processes personal information."
+        },
+        {
+          "evidence_id": "d04c8c390f19.e87",
+          "source_url": "https://supabase.com/contact-us",
+          "excerpt": "help-events@supabase.com For hackathon or event sponsorship requests. While we can't sponsor every event, we'd love to hear about yours. We'll follow up if it's a good fit."
+        },
+        {
+          "evidence_id": "d04c8c390f19.e88",
+          "source_url": "https://supabase.com/contact-us",
+          "excerpt": "legal@supabase.com For general legal inquiries."
+        },
+        {
+          "evidence_id": "d04c8c390f19.e89",
+          "source_url": "https://supabase.com/contact-us",
+          "excerpt": "abuse@supabase.com To report suspected violations of our Acceptable Use Policy , including spam, phishing, malware, or unlawful activity involving Supabase services."
+        },
+        {
+          "evidence_id": "d04c8c390f19.e90",
+          "source_url": "https://supabase.com/contact-us",
+          "excerpt": "security@supabase.com To responsibly disclose potential security vulnerabilities or report suspected security incidents involving Supabase infrastructure or services."
+        },
+        {
+          "evidence_id": "d04c8c390f19.e107",
+          "source_url": "https://supabase.com/blog/supabase-series-f",
+          "excerpt": "4 Jun 2026 · 3 minute read Paul Copplestone CEO and Co-Founder"
+        },
+        {
+          "evidence_id": "d04c8c390f19.e103",
+          "source_url": "https://supabase.com/blog/supabase-series-f",
+          "excerpt": "I work at Supabase because we’re open source. Building for a community of builders is the thing I care most about. One of Supabase’s principles is to support existing tools , working collaboratively with the open source community. Thank you to everyone who has helped along the way, especially those who have contributed directly or indirectly to the tools that make up the Supaba…"
+        },
+        {
+          "evidence_id": "d04c8c390f19.e124",
+          "source_url": "https://supabase.com/blog/authors/paul_copplestone",
+          "excerpt": "CEO and Co-Founder GitHub"
+        }
+      ],
+      "issues": [
+        {
+          "field": "overview",
+          "code": "extraction_insufficient_content_overlap"
+        },
+        {
+          "field": "overview",
+          "code": "insufficient_content_overlap"
+        },
+        {
+          "field": "leadership.linkedin",
+          "code": "no_personal_profile"
+        }
+      ],
+      "usage": {
+        "pages_attempted": 6,
+        "successful_pages": 6,
+        "navigation_attempts": 6,
+        "api_requests": 2,
+        "api_requests_with_reported_usage": 2,
+        "prompt_tokens": 3443,
+        "completion_tokens": 717,
+        "total_tokens": 4160,
+        "rate_wait_seconds": 44.235,
+        "duration_seconds": 54.5,
+        "active_seconds": 10.265
+      }
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "partial",
+      "overview": {
+        "first": {
+          "text": "Vapi provides a unified platform for building advanced voice AI agents with orchestration, real-time monitoring, and enterprise‑grade configurability built for scale.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e12",
+            "0b97f1b95f1f.e11"
+          ]
+        },
+        "second": {
+          "text": "Vapi offers a modular, API‑first voice platform with interchangeable models, voices, logic, and automatic model fallback for seamless integration and no vendor lock‑in.",
+          "evidence_ids": [
+            "0b97f1b95f1f.e107",
+            "0b97f1b95f1f.e71",
+            "0b97f1b95f1f.e108"
+          ]
+        }
+      },
+      "target_audience": {
+        "text": "Developers",
+        "evidence_ids": [
+          "0b97f1b95f1f.e90"
+        ]
+      },
+      "emails": [
+        {
+          "address": "support@vapi.ai",
+          "category": "support",
+          "evidence_id": "0b97f1b95f1f.e28"
+        }
+      ],
+      "leadership": [
+        {
+          "name": "Jordan Dearsley",
+          "title": "CEO",
+          "linkedin_url": null,
+          "evidence_ids": [
+            "0b97f1b95f1f.e213",
+            "0b97f1b95f1f.e209"
+          ],
+          "linkedin_evidence_id": null
+        }
+      ],
+      "confidence_score": 0.8,
+      "confidence_breakdown": {
+        "overview": {
+          "score": 1.0,
+          "reason": "2 of 2 overview sentences supported",
+          "weight": 0.2
+        },
+        "audience": {
+          "score": 1.0,
+          "reason": "Audience supported",
+          "weight": 0.2
+        },
+        "emails": {
+          "score": 1.0,
+          "reason": "Observed public email supported",
+          "weight": 0.2
+        },
+        "leadership": {
+          "score": 1.0,
+          "reason": "1 accepted person-role relationships",
+          "weight": 0.2
+        },
+        "linkedin": {
+          "score": 0.0,
+          "reason": "0 of 1 accepted leaders have corroborated personal profiles",
+          "weight": 0.2
+        }
+      },
+      "evidence": [
+        {
+          "evidence_id": "0b97f1b95f1f.e12",
+          "source_url": "https://vapi.ai/",
+          "excerpt": "Orchestration, real-time monitoring, and enterprise-grade configurability built for scale."
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e11",
+          "source_url": "https://vapi.ai/",
+          "excerpt": "Unified Platform"
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e107",
+          "source_url": "https://vapi.ai/platform",
+          "excerpt": "Modular Platform Swap models, voices, and logic independently, without vendor lock-in."
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e71",
+          "source_url": "https://vapi.ai/platform",
+          "excerpt": "API-First Architecture Every capability is accessible via REST API. Your team owns the integration end to end."
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e108",
+          "source_url": "https://vapi.ai/platform",
+          "excerpt": "Model Fallbacks Automatic failover and latency balancing across model providers, seamlessly."
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e90",
+          "source_url": "https://vapi.ai/platform",
+          "excerpt": "Full API access for developers. A powerful UI for everyone else. ENTERPRISE GUIDE"
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e28",
+          "source_url": "https://docs.vapi.ai/support",
+          "excerpt": "Email Contact support at support@vapi.ai . Core and higher include a response service-level agreement."
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e213",
+          "source_url": "https://vapi.ai/blog/announcing-vapicon-2026",
+          "excerpt": "…re planning for 500 people in a category that had never had a conference. As our CEO Jordan Dearsley wrote afterward: \"Every spreadsheet said the same thing: don't do it.\" Well, we did it anyway. And it surpassed every expectation. On October 2, 2025, more than 850 people showed up in San Francisco for the first summit dedicated entirely to voice AI. 451 companies. 17 industrie…"
+        },
+        {
+          "evidence_id": "0b97f1b95f1f.e209",
+          "source_url": "https://vapi.ai/blog/announcing-vapicon-2026",
+          "excerpt": "Recursive self-improvement is here. Get early access to Agent Loop Join the waitlist Vapi Editorial Team • Aug 12, 2026 2 min read Share"
+        }
+      ],
+      "issues": [
+        {
+          "field": "leadership.linkedin",
+          "code": "no_personal_profile"
+        }
+      ],
+      "usage": {
+        "pages_attempted": 6,
+        "successful_pages": 6,
+        "navigation_attempts": 6,
+        "api_requests": 2,
+        "api_requests_with_reported_usage": 2,
+        "prompt_tokens": 3752,
+        "completion_tokens": 670,
+        "total_tokens": 4422,
+        "rate_wait_seconds": 23.125,
+        "duration_seconds": 33.375,
+        "active_seconds": 10.25
+      }
+    }
+  ]
+}

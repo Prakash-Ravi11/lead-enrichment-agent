@@ -1,0 +1,74 @@
+{
+  "cohorts": {
+    "holdout": {
+      "deere.com": [],
+      "wuxiapptec.com": [
+        {
+          "field": "overview",
+          "text": "WuXi AppTec provides integrated, end\u2011to\u2011end research, development and manufacturing services through its unique CRDMO platform.",
+          "reference_id": "wuxiapptec.com/overview/crdmo",
+          "atom": "Global integrated contract research, development and manufacturing organization",
+          "evidence_ids": [
+            "41cc3f9fed7c.e34"
+          ]
+        },
+        {
+          "field": "overview",
+          "text": "WuXi AppTec provides integrated, end\u2011to\u2011end research, development and manufacturing services through its unique CRDMO platform.",
+          "reference_id": "wuxiapptec.com/overview/research",
+          "atom": "Contract drug discovery and research",
+          "evidence_ids": [
+            "41cc3f9fed7c.e34"
+          ]
+        },
+        {
+          "field": "overview",
+          "text": "WuXi AppTec provides integrated, end\u2011to\u2011end research, development and manufacturing services through its unique CRDMO platform.",
+          "reference_id": "wuxiapptec.com/overview/development",
+          "atom": "Pharmaceutical development services",
+          "evidence_ids": [
+            "41cc3f9fed7c.e34"
+          ]
+        },
+        {
+          "field": "overview",
+          "text": "WuXi AppTec provides integrated, end\u2011to\u2011end research, development and manufacturing services through its unique CRDMO platform.",
+          "reference_id": "wuxiapptec.com/overview/manufacturing",
+          "atom": "Contract pharmaceutical manufacturing",
+          "evidence_ids": [
+            "41cc3f9fed7c.e34"
+          ]
+        },
+        {
+          "field": "overview",
+          "text": "The company also offers an integrated testing platform, WuXi Testing, to help customers deliver innovative medicines across the full discovery and development lifecycle.",
+          "reference_id": "wuxiapptec.com/overview/testing",
+          "atom": "Life-cycle testing services",
+          "evidence_ids": [
+            "41cc3f9fed7c.e2"
+          ]
+        },
+        {
+          "field": "email",
+          "text": "wuxiconcierge@wuxiapptec.com",
+          "email": "wuxiconcierge@wuxiapptec.com",
+          "evidence_ids": [
+            "41cc3f9fed7c.e13"
+          ]
+        },
+        {
+          "field": "overview",
+          "text": "WuXi AppTec provides integrated, end\u2011to\u2011end research, development and manufacturing services through its unique CRDMO platform.",
+          "judgment": "unverifiable",
+          "atom": "The overview describes the CRDMO platform as unique. The source confirms the integrated platform but gives no basis for comparing its uniqueness across providers.",
+          "evidence_ids": [
+            "41cc3f9fed7c.e34"
+          ]
+        }
+      ],
+      "inditex.com": [],
+      "cn.ca": [],
+      "ihcltata.com": []
+    }
+  }
+}

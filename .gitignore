@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+.venv/
+.tools/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+*.py[cod]
+.coverage
+artifacts/
+# Original research files remain local. The publication bundle is under
+# benchmarks/v1_evidence/.
+/benchmarks/freeze.json
+/benchmarks/prediction_ledger.json
+/benchmarks/reference_labels.json
+/benchmarks/retrieval_metrics.json
+/benchmarks/stage_ledger.json
+build/
+dist/

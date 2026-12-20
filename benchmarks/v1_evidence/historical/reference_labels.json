@@ -1,0 +1,3127 @@
+{
+  "review_date": "2026-12-19",
+  "labels": [
+    {
+      "id": "postman.com/overview/api-platform",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "API platform for building and using APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.e17",
+          "original_id": "40a8d303c8f9e22658580f7bbb522be12655f8321c70efec816f2afb50baed58",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "API platform for building and using APIs"
+    },
+    {
+      "id": "postman.com/overview/collaborate",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "API lifecycle collaboration",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.e17",
+          "original_id": "40a8d303c8f9e22658580f7bbb522be12655f8321c70efec816f2afb50baed58",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "API lifecycle collaboration"
+    },
+    {
+      "id": "postman.com/overview/design",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Design APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Design APIs"
+    },
+    {
+      "id": "postman.com/overview/test",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Test APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Test APIs"
+    },
+    {
+      "id": "postman.com/overview/document",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Document APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Document APIs"
+    },
+    {
+      "id": "postman.com/overview/monitor",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Monitor APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Monitor APIs"
+    },
+    {
+      "id": "postman.com/overview/govern",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Govern APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Govern APIs"
+    },
+    {
+      "id": "postman.com/overview/agent-context",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Provide API context for AI agents",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Provide API context for AI agents"
+    },
+    {
+      "id": "postman.com/overview/api-network",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Publish and discover reusable APIs via the API Network",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e45",
+          "original_id": "b0036a30167f2670427108897d0f54ac72f2a7f062f82cc4a0b1d562838cc126",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Publish and discover reusable APIs via the API Network"
+    },
+    {
+      "id": "postman.com/audience/developer",
+      "domain": "postman.com",
+      "field": "audience",
+      "fact": "Developers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.e19",
+          "original_id": "fb5f575064f708212b0c55db18974901877572adc951e8e3569e981e16750ad8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developers"
+    },
+    {
+      "id": "postman.com/audience/team",
+      "domain": "postman.com",
+      "field": "audience",
+      "fact": "API teams",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e144",
+          "original_id": "4881a24efe1ece2fe33db27cd74df951609ed59806d36ab3019437bbdd3919fb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "API teams"
+    },
+    {
+      "id": "postman.com/audience/enterprise",
+      "domain": "postman.com",
+      "field": "audience",
+      "fact": "Enterprises with API programs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/product/",
+          "evidence_id": "697458344ac9.e55",
+          "original_id": "86c5a60c95c5ba5355cf7067f96a66f9fef2713ee9146c9901b05ed4a91018e3",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprises with API programs"
+    },
+    {
+      "id": "postman.com/leadership/abhinav-ceo",
+      "domain": "postman.com",
+      "field": "leadership",
+      "fact": "Abhinav Asthana \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Abhinav Asthana",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.e13",
+          "original_id": "a117b2a9f3055b68066845a5edb6b1752591a1b58b5d1cdb0270f10c1b4163ac",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e147",
+          "original_id": "d65f5bcf3f47a89ddad8caddcb83e7ff1e2590ef27be3268a99f1a49a21c1457",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Abhinav Asthana \u2014 CEO"
+    },
+    {
+      "id": "postman.com/leadership/abhinav-founder",
+      "domain": "postman.com",
+      "field": "leadership",
+      "fact": "Abhinav Asthana \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Abhinav Asthana",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.e13",
+          "original_id": "a117b2a9f3055b68066845a5edb6b1752591a1b58b5d1cdb0270f10c1b4163ac",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e147",
+          "original_id": "d65f5bcf3f47a89ddad8caddcb83e7ff1e2590ef27be3268a99f1a49a21c1457",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Abhinav Asthana \u2014 Co-founder"
+    },
+    {
+      "id": "postman.com/leadership/ankit-cto",
+      "domain": "postman.com",
+      "field": "leadership",
+      "fact": "Ankit Sobti \u2014 CTO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Ankit Sobti",
+      "role": "CTO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e146",
+          "original_id": "219a123ee45c335b6b22286c86991bc584d53ef70c70b9a382f00dc807024646",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ankit Sobti \u2014 CTO"
+    },
+    {
+      "id": "postman.com/leadership/ankit-founder",
+      "domain": "postman.com",
+      "field": "leadership",
+      "fact": "Ankit Sobti \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Ankit Sobti",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e146",
+          "original_id": "219a123ee45c335b6b22286c86991bc584d53ef70c70b9a382f00dc807024646",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ankit Sobti \u2014 Co-founder"
+    },
+    {
+      "id": "postman.com/leadership/abhijit-founder",
+      "domain": "postman.com",
+      "field": "leadership",
+      "fact": "Abhijit Kane \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Abhijit Kane",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e145",
+          "original_id": "2d0088444e2051bba8f3e431157bd6a933d8d18a63388439254ac872e3d3049b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Abhijit Kane \u2014 Co-founder"
+    },
+    {
+      "id": "postman.com/email/general",
+      "domain": "postman.com",
+      "field": "email",
+      "fact": "info@postman.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "info@postman.com",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.m1",
+          "related_evidence_id": "697458344ac9.e14",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "info@postman.com"
+    },
+    {
+      "id": "postman.com/email/japan",
+      "domain": "postman.com",
+      "field": "email",
+      "fact": "info-jp@postman.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "info-jp@postman.com",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/about-postman/",
+          "evidence_id": "697458344ac9.m2",
+          "related_evidence_id": "697458344ac9.e15",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "info-jp@postman.com"
+    },
+    {
+      "id": "postman.com/linkedin/abhijit",
+      "domain": "postman.com",
+      "field": "linkedin",
+      "fact": "Abhijit Kane \u2014 https://in.linkedin.com/in/abhijitkane",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Abhijit Kane",
+      "profile_url": "https://in.linkedin.com/in/abhijitkane",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.p1",
+          "related_evidence_id": "697458344ac9.e145",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e145",
+          "original_id": "2d0088444e2051bba8f3e431157bd6a933d8d18a63388439254ac872e3d3049b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Abhijit Kane \u2014 https://in.linkedin.com/in/abhijitkane"
+    },
+    {
+      "id": "postman.com/linkedin/ankit",
+      "domain": "postman.com",
+      "field": "linkedin",
+      "fact": "Ankit Sobti \u2014 https://www.linkedin.com/in/ankit-sobti",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Ankit Sobti",
+      "profile_url": "https://www.linkedin.com/in/ankit-sobti",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.p2",
+          "related_evidence_id": "697458344ac9.e146",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e146",
+          "original_id": "219a123ee45c335b6b22286c86991bc584d53ef70c70b9a382f00dc807024646",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Ankit Sobti \u2014 https://www.linkedin.com/in/ankit-sobti"
+    },
+    {
+      "id": "postman.com/linkedin/abhinav",
+      "domain": "postman.com",
+      "field": "linkedin",
+      "fact": "Abhinav Asthana \u2014 https://www.linkedin.com/in/abhinavasthana",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Abhinav Asthana",
+      "profile_url": "https://www.linkedin.com/in/abhinavasthana",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.p3",
+          "related_evidence_id": "697458344ac9.e147",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.postman.com/company/press-media/",
+          "evidence_id": "697458344ac9.e147",
+          "original_id": "d65f5bcf3f47a89ddad8caddcb83e7ff1e2590ef27be3268a99f1a49a21c1457",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Abhinav Asthana \u2014 https://www.linkedin.com/in/abhinavasthana"
+    },
+    {
+      "id": "postman.com/overview/environments",
+      "domain": "postman.com",
+      "field": "overview",
+      "fact": "Reusable variables scoped to request environments",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://learning.postman.com/docs/getting-started/basics/postman-elements",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Reusable variables scoped to request environments"
+    },
+    {
+      "id": "supabase.com/overview/postgres",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Full Postgres database per project",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e6",
+          "original_id": "7ac522f8ec0827ddcac4ff1b4b72d3eeb0493c24c922a69d8b8334c9e5817f2e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Full Postgres database per project"
+    },
+    {
+      "id": "supabase.com/overview/auth",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Authentication",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Authentication"
+    },
+    {
+      "id": "supabase.com/overview/data-api",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Data APIs",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Data APIs"
+    },
+    {
+      "id": "supabase.com/overview/edge",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Edge Functions",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Edge Functions"
+    },
+    {
+      "id": "supabase.com/overview/realtime",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Realtime data",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Realtime data"
+    },
+    {
+      "id": "supabase.com/overview/storage",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Storage",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Storage"
+    },
+    {
+      "id": "supabase.com/overview/vector",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Vector embeddings",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e5",
+          "original_id": "920c4a1ef707d5098ff621dcb13d6dac6643bf3b3555913ca28ff31fdeee1f8e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Vector embeddings"
+    },
+    {
+      "id": "supabase.com/overview/open-source",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Open-source developer platform",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e29",
+          "original_id": "1688d2b8e35a87e77e9c6b377bbecfad3c8a2ce6b764bb0254ffb60305a3040b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Open-source developer platform"
+    },
+    {
+      "id": "supabase.com/overview/self-host",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Can be self-hosted",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e29",
+          "original_id": "1688d2b8e35a87e77e9c6b377bbecfad3c8a2ce6b764bb0254ffb60305a3040b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Can be self-hosted"
+    },
+    {
+      "id": "supabase.com/audience/developer",
+      "domain": "supabase.com",
+      "field": "audience",
+      "fact": "Developers building applications",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/",
+          "evidence_id": "d04c8c390f19.e29",
+          "original_id": "1688d2b8e35a87e77e9c6b377bbecfad3c8a2ce6b764bb0254ffb60305a3040b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developers building applications"
+    },
+    {
+      "id": "supabase.com/leadership/paul-ceo",
+      "domain": "supabase.com",
+      "field": "leadership",
+      "fact": "Paul Copplestone \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Paul Copplestone",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/blog/supabase-series-f",
+          "evidence_id": "d04c8c390f19.e107",
+          "original_id": "d4e8ba53b07be1c477d10a1c2a847723bfceb8e6536eb5e185eec7c51f12e8bf",
+          "source_date": "2026-06-04"
+        },
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/blog/authors/paul_copplestone",
+          "evidence_id": "d04c8c390f19.e124",
+          "original_id": "d5a12a2763ec4cdfdcf75d3c1fae09532e4a5307af984ccef53006bd8af7a530",
+          "source_date": "2026-06-04"
+        }
+      ],
+      "evidence_summary": "Paul Copplestone \u2014 CEO"
+    },
+    {
+      "id": "supabase.com/leadership/paul-founder",
+      "domain": "supabase.com",
+      "field": "leadership",
+      "fact": "Paul Copplestone \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Paul Copplestone",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/blog/supabase-series-f",
+          "evidence_id": "d04c8c390f19.e107",
+          "original_id": "d4e8ba53b07be1c477d10a1c2a847723bfceb8e6536eb5e185eec7c51f12e8bf",
+          "source_date": "2026-06-04"
+        },
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/blog/authors/paul_copplestone",
+          "evidence_id": "d04c8c390f19.e124",
+          "original_id": "d5a12a2763ec4cdfdcf75d3c1fae09532e4a5307af984ccef53006bd8af7a530",
+          "source_date": "2026-06-04"
+        }
+      ],
+      "evidence_summary": "Paul Copplestone \u2014 Co-founder"
+    },
+    {
+      "id": "supabase.com/email/privacy",
+      "domain": "supabase.com",
+      "field": "email",
+      "fact": "privacy@supabase.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "privacy@supabase.com",
+      "contact_type": "privacy",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/contact-us",
+          "evidence_id": "d04c8c390f19.m1",
+          "related_evidence_id": "d04c8c390f19.e86",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "privacy@supabase.com"
+    },
+    {
+      "id": "supabase.com/email/events",
+      "domain": "supabase.com",
+      "field": "email",
+      "fact": "help-events@supabase.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "help-events@supabase.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/contact-us",
+          "evidence_id": "d04c8c390f19.m2",
+          "related_evidence_id": "d04c8c390f19.e87",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "help-events@supabase.com"
+    },
+    {
+      "id": "supabase.com/email/legal",
+      "domain": "supabase.com",
+      "field": "email",
+      "fact": "legal@supabase.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "legal@supabase.com",
+      "contact_type": "legal",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/contact-us",
+          "evidence_id": "d04c8c390f19.m3",
+          "related_evidence_id": "d04c8c390f19.e88",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "legal@supabase.com"
+    },
+    {
+      "id": "supabase.com/email/abuse",
+      "domain": "supabase.com",
+      "field": "email",
+      "fact": "abuse@supabase.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "abuse@supabase.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/contact-us",
+          "evidence_id": "d04c8c390f19.m4",
+          "related_evidence_id": "d04c8c390f19.e89",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "abuse@supabase.com"
+    },
+    {
+      "id": "supabase.com/email/security",
+      "domain": "supabase.com",
+      "field": "email",
+      "fact": "security@supabase.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "security@supabase.com",
+      "contact_type": "security",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://supabase.com/contact-us",
+          "evidence_id": "d04c8c390f19.m5",
+          "related_evidence_id": "d04c8c390f19.e90",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "security@supabase.com"
+    },
+    {
+      "id": "supabase.com/overview/pitr",
+      "domain": "supabase.com",
+      "field": "overview",
+      "fact": "Managed database point-in-time recovery",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://supabase.com/solutions/postgres-developers",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Managed database point-in-time recovery"
+    },
+    {
+      "id": "vapi.ai/overview/voice-platform",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Voice AI agent building and deployment platform",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e12",
+          "original_id": "9cb9f4a6b39c9ae6adaa55f7e798c8de64c48e97e513a24d12106144a88ac0a2",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e13",
+          "original_id": "2aa63cb3a12b228c6bcbb2870965b4cf5e9e30038faea8ddc8824e0a4a561784",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Voice AI agent building and deployment platform"
+    },
+    {
+      "id": "vapi.ai/overview/orchestrate",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Orchestration",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e12",
+          "original_id": "9cb9f4a6b39c9ae6adaa55f7e798c8de64c48e97e513a24d12106144a88ac0a2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Orchestration"
+    },
+    {
+      "id": "vapi.ai/overview/monitor",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Real-time monitoring",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e12",
+          "original_id": "9cb9f4a6b39c9ae6adaa55f7e798c8de64c48e97e513a24d12106144a88ac0a2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Real-time monitoring"
+    },
+    {
+      "id": "vapi.ai/overview/enterprise-config",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Enterprise-grade configuration",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e12",
+          "original_id": "9cb9f4a6b39c9ae6adaa55f7e798c8de64c48e97e513a24d12106144a88ac0a2",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprise-grade configuration"
+    },
+    {
+      "id": "vapi.ai/overview/telephony",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Configurable telephony",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e13",
+          "original_id": "2aa63cb3a12b228c6bcbb2870965b4cf5e9e30038faea8ddc8824e0a4a561784",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Configurable telephony"
+    },
+    {
+      "id": "vapi.ai/overview/api-first",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "API-first agent platform",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/platform",
+          "evidence_id": "0b97f1b95f1f.e71",
+          "original_id": "862d881997868e585811c92e21e89e857c72b8d91946c1fdcb3686c814a25058",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "API-first agent platform"
+    },
+    {
+      "id": "vapi.ai/overview/modular",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Interchangeable models, voices, and logic without vendor lock-in",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/platform",
+          "evidence_id": "0b97f1b95f1f.e107",
+          "original_id": "56136147aa251d1baa9ad40f822f88e3b8da0427784d1164ae17952809ec9fd7",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Interchangeable models, voices, and logic without vendor lock-in"
+    },
+    {
+      "id": "vapi.ai/overview/fallback",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Automatic model fallback",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/platform",
+          "evidence_id": "0b97f1b95f1f.e108",
+          "original_id": "bf46655e26fbe39b3c83a77a89a844b1f2332aba17abf64139b975fa99be653e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Automatic model fallback"
+    },
+    {
+      "id": "vapi.ai/audience/developer",
+      "domain": "vapi.ai",
+      "field": "audience",
+      "fact": "Developers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/platform",
+          "evidence_id": "0b97f1b95f1f.e90",
+          "original_id": "7bb1b0e1d81ad2ae91926afb0d5f88e76f627f18a63a395d1dac3d729a3afbc1",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developers"
+    },
+    {
+      "id": "vapi.ai/audience/nondeveloper",
+      "domain": "vapi.ai",
+      "field": "audience",
+      "fact": "Nondeveloper users of the UI",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/platform",
+          "evidence_id": "0b97f1b95f1f.e90",
+          "original_id": "7bb1b0e1d81ad2ae91926afb0d5f88e76f627f18a63a395d1dac3d729a3afbc1",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Nondeveloper users of the UI"
+    },
+    {
+      "id": "vapi.ai/audience/enterprise",
+      "domain": "vapi.ai",
+      "field": "audience",
+      "fact": "Enterprises",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/",
+          "evidence_id": "0b97f1b95f1f.e18",
+          "original_id": "287b4c777b1ea995004289fc3b5bbb4a93446e6dcd441b69e662f2c7a44d8427",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprises"
+    },
+    {
+      "id": "vapi.ai/email/support",
+      "domain": "vapi.ai",
+      "field": "email",
+      "fact": "support@vapi.ai",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "support@vapi.ai",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://docs.vapi.ai/support",
+          "evidence_id": "0b97f1b95f1f.m1",
+          "related_evidence_id": "0b97f1b95f1f.e28",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "support@vapi.ai"
+    },
+    {
+      "id": "vapi.ai/email/events",
+      "domain": "vapi.ai",
+      "field": "email",
+      "fact": "sponsors@vapicon.ai",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": "Separate event domain and sponsorship purpose. Confirm whether it belongs in the company contact scope.",
+      "eligibility": "ambiguous",
+      "email": "sponsors@vapicon.ai",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/blog/announcing-vapicon-2026",
+          "evidence_id": "0b97f1b95f1f.m2",
+          "related_evidence_id": "0b97f1b95f1f.e208",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "sponsors@vapicon.ai"
+    },
+    {
+      "id": "vapi.ai/leadership/jordan-ceo",
+      "domain": "vapi.ai",
+      "field": "leadership",
+      "fact": "Jordan Dearsley \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Jordan Dearsley",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://vapi.ai/blog/announcing-vapicon-2026",
+          "evidence_id": "0b97f1b95f1f.e213",
+          "original_id": "c69bce28635c20e146f539bcfc6ab89160ee190e9af6956bb34e3fb2eaceb5a8",
+          "source_date": "2026-08-12"
+        }
+      ],
+      "evidence_summary": "Jordan Dearsley \u2014 CEO"
+    },
+    {
+      "id": "vapi.ai/overview/outbound",
+      "domain": "vapi.ai",
+      "field": "overview",
+      "fact": "Place outbound calls from imported phone numbers",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://docs.vapi.ai/quickstart/phone",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Place outbound calls from imported phone numbers"
+    },
+    {
+      "id": "stripe.com/overview/infrastructure",
+      "domain": "stripe.com",
+      "field": "overview",
+      "fact": "Programmable financial infrastructure",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in/about",
+          "evidence_id": "897f2f949f3b.e81",
+          "original_id": "f0d216fddabbd95aaafb5c3737eaa79c5924b3404485364e8218b8585549813b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Programmable financial infrastructure"
+    },
+    {
+      "id": "stripe.com/overview/payments",
+      "domain": "stripe.com",
+      "field": "overview",
+      "fact": "Payment acceptance",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e16",
+          "original_id": "391726c5b3e422c934534349623afc8560c07a6e5ea3a4c666fa49c0cf69a1ff",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e14",
+          "original_id": "cf578a54d9e33fa944ac4f2b3755266e94fced9d2b2775ef12be17aea1bf328f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Payment acceptance"
+    },
+    {
+      "id": "stripe.com/overview/financial-services",
+      "domain": "stripe.com",
+      "field": "overview",
+      "fact": "Offer financial services",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e16",
+          "original_id": "391726c5b3e422c934534349623afc8560c07a6e5ea3a4c666fa49c0cf69a1ff",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e14",
+          "original_id": "cf578a54d9e33fa944ac4f2b3755266e94fced9d2b2775ef12be17aea1bf328f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Offer financial services"
+    },
+    {
+      "id": "stripe.com/overview/revenue",
+      "domain": "stripe.com",
+      "field": "overview",
+      "fact": "Custom revenue models",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e16",
+          "original_id": "391726c5b3e422c934534349623afc8560c07a6e5ea3a4c666fa49c0cf69a1ff",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Custom revenue models"
+    },
+    {
+      "id": "stripe.com/audience/business",
+      "domain": "stripe.com",
+      "field": "audience",
+      "fact": "Businesses generally",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in/about",
+          "evidence_id": "897f2f949f3b.e81",
+          "original_id": "f0d216fddabbd95aaafb5c3737eaa79c5924b3404485364e8218b8585549813b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Businesses generally"
+    },
+    {
+      "id": "stripe.com/audience/startup",
+      "domain": "stripe.com",
+      "field": "audience",
+      "fact": "Startups",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e33",
+          "original_id": "3870e56e18c62a2ba73b257fd74dcd72e9e17167be45db54778ad800691bbe38",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Startups"
+    },
+    {
+      "id": "stripe.com/audience/solo-founder",
+      "domain": "stripe.com",
+      "field": "audience",
+      "fact": "Solo founders",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in/about",
+          "evidence_id": "897f2f949f3b.e81",
+          "original_id": "f0d216fddabbd95aaafb5c3737eaa79c5924b3404485364e8218b8585549813b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Solo founders"
+    },
+    {
+      "id": "stripe.com/audience/enterprise",
+      "domain": "stripe.com",
+      "field": "audience",
+      "fact": "Enterprises",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e2",
+          "original_id": "5e8435ef38bd0015fadd99d61f93eec8f7318c44370a9b226c6a4293fb847c5f",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in/about",
+          "evidence_id": "897f2f949f3b.e81",
+          "original_id": "f0d216fddabbd95aaafb5c3737eaa79c5924b3404485364e8218b8585549813b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprises"
+    },
+    {
+      "id": "stripe.com/leadership/patrick-founder",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Patrick Collison \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Patrick Collison",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Patrick Collison \u2014 Co-founder"
+    },
+    {
+      "id": "stripe.com/leadership/patrick-ceo",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Patrick Collison \u2014 CEO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Patrick Collison",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Patrick Collison \u2014 CEO"
+    },
+    {
+      "id": "stripe.com/leadership/john-founder",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "John Collison \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "John Collison",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "John Collison \u2014 Co-founder"
+    },
+    {
+      "id": "stripe.com/leadership/john-president",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "John Collison \u2014 President",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "John Collison",
+      "role": "President",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "John Collison \u2014 President"
+    },
+    {
+      "id": "notion.com/overview/workspace",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "All-in-one customizable workspace",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/about",
+          "evidence_id": "548a7e693fd2.e18",
+          "original_id": "127ff1f2ae0b667430dbd51cfb8cd94aec577cddd4ca045c59b3270d71ba3207",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "All-in-one customizable workspace"
+    },
+    {
+      "id": "notion.com/overview/tasks",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Task lists",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/about",
+          "evidence_id": "548a7e693fd2.e18",
+          "original_id": "127ff1f2ae0b667430dbd51cfb8cd94aec577cddd4ca045c59b3270d71ba3207",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Task lists"
+    },
+    {
+      "id": "notion.com/overview/roadmaps",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Product roadmaps",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/about",
+          "evidence_id": "548a7e693fd2.e18",
+          "original_id": "127ff1f2ae0b667430dbd51cfb8cd94aec577cddd4ca045c59b3270d71ba3207",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Product roadmaps"
+    },
+    {
+      "id": "notion.com/overview/repository",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Design repositories",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/about",
+          "evidence_id": "548a7e693fd2.e18",
+          "original_id": "127ff1f2ae0b667430dbd51cfb8cd94aec577cddd4ca045c59b3270d71ba3207",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Design repositories"
+    },
+    {
+      "id": "notion.com/overview/blocks",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Custom building blocks",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/about",
+          "evidence_id": "548a7e693fd2.e18",
+          "original_id": "127ff1f2ae0b667430dbd51cfb8cd94aec577cddd4ca045c59b3270d71ba3207",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Custom building blocks"
+    },
+    {
+      "id": "notion.com/overview/context",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Shared team knowledge and AI context",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e2",
+          "original_id": "4479fabf71f3c0c8d367c48f714ee142d23334c3564955d514fad32c54458725",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e3",
+          "original_id": "67bc65ad8751ca52bee1a3b09c5f5b1eda95a231fd9414c259e37e25d22ccc48",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e7",
+          "original_id": "5701404d6945aaaec4720bcc734908ce774dbff411068a9f649ca3f575e0fa11",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Shared team knowledge and AI context"
+    },
+    {
+      "id": "notion.com/overview/docs",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Documents in the shared workspace",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e3",
+          "original_id": "67bc65ad8751ca52bee1a3b09c5f5b1eda95a231fd9414c259e37e25d22ccc48",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Documents in the shared workspace"
+    },
+    {
+      "id": "notion.com/overview/meetings",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Meetings in the shared workspace",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e3",
+          "original_id": "67bc65ad8751ca52bee1a3b09c5f5b1eda95a231fd9414c259e37e25d22ccc48",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Meetings in the shared workspace"
+    },
+    {
+      "id": "notion.com/overview/automate",
+      "domain": "notion.com",
+      "field": "overview",
+      "fact": "Custom agents automate recurring work",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/help",
+          "evidence_id": "548a7e693fd2.e29",
+          "original_id": "1eeddce3911d1c3d043bbcc04315d5e881ab178041a2014f8e6e171f93dd8cfa",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Custom agents automate recurring work"
+    },
+    {
+      "id": "notion.com/audience/team",
+      "domain": "notion.com",
+      "field": "audience",
+      "fact": "Teams",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e2",
+          "original_id": "4479fabf71f3c0c8d367c48f714ee142d23334c3564955d514fad32c54458725",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e3",
+          "original_id": "67bc65ad8751ca52bee1a3b09c5f5b1eda95a231fd9414c259e37e25d22ccc48",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e7",
+          "original_id": "5701404d6945aaaec4720bcc734908ce774dbff411068a9f649ca3f575e0fa11",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Teams"
+    },
+    {
+      "id": "notion.com/audience/agent",
+      "domain": "notion.com",
+      "field": "audience",
+      "fact": "AI agents as workspace users",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e2",
+          "original_id": "4479fabf71f3c0c8d367c48f714ee142d23334c3564955d514fad32c54458725",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e3",
+          "original_id": "67bc65ad8751ca52bee1a3b09c5f5b1eda95a231fd9414c259e37e25d22ccc48",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.notion.com/",
+          "evidence_id": "548a7e693fd2.e7",
+          "original_id": "5701404d6945aaaec4720bcc734908ce774dbff411068a9f649ca3f575e0fa11",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "AI agents as workspace users"
+    },
+    {
+      "id": "notion.com/leadership/max-cto",
+      "domain": "notion.com",
+      "field": "leadership",
+      "fact": "Max Schoening \u2014 CTO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Max Schoening",
+      "role": "CTO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.notion.com/blog/meet-max-schoening-notion-cto",
+          "source_date": "2026-09-24"
+        }
+      ],
+      "evidence_summary": "Max Schoening \u2014 CTO"
+    },
+    {
+      "id": "notion.com/leadership/ivan-founder",
+      "domain": "notion.com",
+      "field": "leadership",
+      "fact": "Ivan Zhao \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Ivan Zhao",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.notion.com/blog/behind-the-scenes-notion-ai",
+          "source_date": "2023-11-30"
+        }
+      ],
+      "evidence_summary": "Ivan Zhao \u2014 Co-founder"
+    },
+    {
+      "id": "figma.com/overview/workspace",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "One workspace spanning product development",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/",
+          "evidence_id": "7d4f71e85a9b.e1",
+          "original_id": "ffd81d48b60032a81ae660ce99618d1c8bdadfc7a4d0c7d0186252e2a72a9701",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "One workspace spanning product development"
+    },
+    {
+      "id": "figma.com/overview/design",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "Design apps, websites and digital products",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/",
+          "evidence_id": "7d4f71e85a9b.e2",
+          "original_id": "08ff4b597158b7c5beec3fa1ee7c25466c4fa0b1a838184838a05e76e77c2ac1",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e201",
+          "original_id": "045fc49fd55bfd2d9b788fbdb751a211dceaa88e57fbf251d43bd1aca5fd0aa8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Design apps, websites and digital products"
+    },
+    {
+      "id": "figma.com/overview/build",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "Developer tools for building products",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/",
+          "evidence_id": "7d4f71e85a9b.e3",
+          "original_id": "5637622ad8f6f6b114c239c9876dcaecf43b15e5b785979f88eb065c216566b5",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developer tools for building products"
+    },
+    {
+      "id": "figma.com/overview/ai-context",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "AI and team collaboration with shared context",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/",
+          "evidence_id": "7d4f71e85a9b.e6",
+          "original_id": "16dbdc5b5ce71efd4480201e0e10a257fb1e4c3a96a7230c76334c54b310608c",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "AI and team collaboration with shared context"
+    },
+    {
+      "id": "figma.com/overview/whiteboard",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "FigJam online whiteboard",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e203",
+          "original_id": "c315d47787a66cfda137505e0fa31509c1fa8d2ef9c5e0a405fecc82ef521404",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "FigJam online whiteboard"
+    },
+    {
+      "id": "figma.com/overview/slides",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "Collaborative slide presentations",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e210",
+          "original_id": "77581bacde8ab1524c9d4706b3a7d52a88be92328b4362a5d3dd6bdb64f237d5",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Collaborative slide presentations"
+    },
+    {
+      "id": "figma.com/overview/prototype",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "Digital product prototyping",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e231",
+          "original_id": "074cc70ff0f2f25516258b3b30db2e8664b68f4c1af18ede591000502a80fa5e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Digital product prototyping"
+    },
+    {
+      "id": "figma.com/audience/enterprise",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Enterprises",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/pricing/",
+          "evidence_id": "7d4f71e85a9b.e130",
+          "original_id": "42618516e1d34747e77a4d6f5f2f9947d0131e982c910ea07cb66498354bb0cb",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprises"
+    },
+    {
+      "id": "figma.com/audience/designer",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Designers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e201",
+          "original_id": "045fc49fd55bfd2d9b788fbdb751a211dceaa88e57fbf251d43bd1aca5fd0aa8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Designers"
+    },
+    {
+      "id": "figma.com/audience/developer",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Developers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e201",
+          "original_id": "045fc49fd55bfd2d9b788fbdb751a211dceaa88e57fbf251d43bd1aca5fd0aa8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developers"
+    },
+    {
+      "id": "figma.com/audience/product-manager",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Product managers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e201",
+          "original_id": "045fc49fd55bfd2d9b788fbdb751a211dceaa88e57fbf251d43bd1aca5fd0aa8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Product managers"
+    },
+    {
+      "id": "figma.com/audience/collaborator",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Product collaborators",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e201",
+          "original_id": "045fc49fd55bfd2d9b788fbdb751a211dceaa88e57fbf251d43bd1aca5fd0aa8",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Product collaborators"
+    },
+    {
+      "id": "figma.com/audience/student",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Students",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e238",
+          "original_id": "aed384541a21f03492eb69931594f68741331d060145c2fd8875b9c6e2d20c4e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Students"
+    },
+    {
+      "id": "figma.com/audience/educator",
+      "domain": "figma.com",
+      "field": "audience",
+      "fact": "Educators",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e238",
+          "original_id": "aed384541a21f03492eb69931594f68741331d060145c2fd8875b9c6e2d20c4e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Educators"
+    },
+    {
+      "id": "figma.com/email/press",
+      "domain": "figma.com",
+      "field": "email",
+      "fact": "press@figma.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "press@figma.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/contact/",
+          "evidence_id": "7d4f71e85a9b.m1",
+          "related_evidence_id": "7d4f71e85a9b.e22",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "press@figma.com"
+    },
+    {
+      "id": "figma.com/leadership/dylan-ceo",
+      "domain": "figma.com",
+      "field": "leadership",
+      "fact": "Dylan Field \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Dylan Field",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e205",
+          "original_id": "10cd98a51780f58212c81ea0bb8ccf8a7fda71ce150b4e73b81697be080264cd",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e206",
+          "original_id": "98af6752e72bb66b5cdfdd144f3d22185331cb07c64a34836c7b7a488dbad787",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Dylan Field \u2014 CEO"
+    },
+    {
+      "id": "figma.com/leadership/dylan-founder",
+      "domain": "figma.com",
+      "field": "leadership",
+      "fact": "Dylan Field \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Dylan Field",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.figma.com/newsroom/",
+          "evidence_id": "7d4f71e85a9b.e205",
+          "original_id": "10cd98a51780f58212c81ea0bb8ccf8a7fda71ce150b4e73b81697be080264cd",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Dylan Field \u2014 Co-founder"
+    },
+    {
+      "id": "figma.com/overview/tokens",
+      "domain": "figma.com",
+      "field": "overview",
+      "fact": "Design-token management through variables and aliases",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Design-token management through variables and aliases"
+    },
+    {
+      "id": "cloudflare.com/overview/global",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "Global network services platform",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/about/",
+          "evidence_id": "83f88fbbb77c.e31",
+          "original_id": "122ff6243b04d30836f6f24b8812f0be9f500cd1c75f19aa7adf89484e12d34f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Global network services platform"
+    },
+    {
+      "id": "cloudflare.com/overview/security",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "Improves Internet security",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/about/",
+          "evidence_id": "83f88fbbb77c.e31",
+          "original_id": "122ff6243b04d30836f6f24b8812f0be9f500cd1c75f19aa7adf89484e12d34f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Improves Internet security"
+    },
+    {
+      "id": "cloudflare.com/overview/performance",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "Improves Internet performance",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/about/",
+          "evidence_id": "83f88fbbb77c.e31",
+          "original_id": "122ff6243b04d30836f6f24b8812f0be9f500cd1c75f19aa7adf89484e12d34f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Improves Internet performance"
+    },
+    {
+      "id": "cloudflare.com/overview/reliability",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "Improves Internet reliability",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/about/",
+          "evidence_id": "83f88fbbb77c.e31",
+          "original_id": "122ff6243b04d30836f6f24b8812f0be9f500cd1c75f19aa7adf89484e12d34f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Improves Internet reliability"
+    },
+    {
+      "id": "cloudflare.com/overview/sase",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "SASE protects workforce, agents, and infrastructure",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+          "evidence_id": "83f88fbbb77c.e58",
+          "original_id": "0cedfc465edabb861560d7fbeed1aac82af25034960bd596ed399282eb1c815f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "SASE protects workforce, agents, and infrastructure"
+    },
+    {
+      "id": "cloudflare.com/overview/ddos",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "DDoS attack mitigation",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+          "evidence_id": "83f88fbbb77c.e59",
+          "original_id": "8b2e8c06a7a8da5c8a13710773f8622d140900410e5a348c103af98b7d17a75e",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "DDoS attack mitigation"
+    },
+    {
+      "id": "cloudflare.com/overview/ai-deploy",
+      "domain": "cloudflare.com",
+      "field": "overview",
+      "fact": "Deploy AI applications on the network",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+          "evidence_id": "83f88fbbb77c.e56",
+          "original_id": "d70cf0f9199080927c5944c1bed50fc55310f9455a2bb3ed899e05fa57fb4453",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Deploy AI applications on the network"
+    },
+    {
+      "id": "cloudflare.com/audience/business",
+      "domain": "cloudflare.com",
+      "field": "audience",
+      "fact": "Businesses of all sizes",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/about/",
+          "evidence_id": "83f88fbbb77c.e31",
+          "original_id": "122ff6243b04d30836f6f24b8812f0be9f500cd1c75f19aa7adf89484e12d34f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Businesses of all sizes"
+    },
+    {
+      "id": "cloudflare.com/audience/startup",
+      "domain": "cloudflare.com",
+      "field": "audience",
+      "fact": "Startups",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/",
+          "evidence_id": "83f88fbbb77c.e4",
+          "original_id": "4304fc5c9dc8c96f0ec83dea692ffee284be97f1f012197dd0ae1e9a6ca13ba9",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Startups"
+    },
+    {
+      "id": "cloudflare.com/audience/enterprise",
+      "domain": "cloudflare.com",
+      "field": "audience",
+      "fact": "Enterprises",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/",
+          "evidence_id": "83f88fbbb77c.e4",
+          "original_id": "4304fc5c9dc8c96f0ec83dea692ffee284be97f1f012197dd0ae1e9a6ca13ba9",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/resource/contact-enterprise-sales/",
+          "evidence_id": "83f88fbbb77c.e58",
+          "original_id": "0cedfc465edabb861560d7fbeed1aac82af25034960bd596ed399282eb1c815f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Enterprises"
+    },
+    {
+      "id": "cloudflare.com/audience/developer",
+      "domain": "cloudflare.com",
+      "field": "audience",
+      "fact": "Developers",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/",
+          "evidence_id": "83f88fbbb77c.e25",
+          "original_id": "30aae295b25739153f0e15541c3a69a8d816d6fa747239fc4d8409ea472323fd",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Developers"
+    },
+    {
+      "id": "cloudflare.com/email/press",
+      "domain": "cloudflare.com",
+      "field": "email",
+      "fact": "press@cloudflare.com",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "press@cloudflare.com",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/press/",
+          "evidence_id": "83f88fbbb77c.m1",
+          "related_evidence_id": "83f88fbbb77c.e123",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "press@cloudflare.com"
+    },
+    {
+      "id": "cloudflare.com/leadership/matthew-ceo",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Matthew Prince \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Matthew Prince",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/press/",
+          "evidence_id": "83f88fbbb77c.e127",
+          "original_id": "65577b2f0b56af0ee140d870d31a9e037b963d49e7d7e60c09abc407d2ad862d",
+          "source_date": "2026-06"
+        },
+        {
+          "kind": "capture",
+          "url": "https://www.cloudflare.com/de-de/press/",
+          "evidence_id": "83f88fbbb77c.e164",
+          "original_id": "4a5af62e08eeb6b9dab1fc2ca374603d1673dfa3ee24ad1dcb2baea510ec9feb",
+          "source_date": "2026-06"
+        }
+      ],
+      "evidence_summary": "Matthew Prince \u2014 CEO"
+    },
+    {
+      "id": "cloudflare.com/leadership/matthew-founder",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Matthew Prince \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Matthew Prince",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/en-gb/press/press-kit/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Matthew Prince \u2014 Co-founder"
+    },
+    {
+      "id": "cloudflare.com/leadership/michelle-founder",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Michelle Zatlyn \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Michelle Zatlyn",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/en-gb/press/press-kit/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Michelle Zatlyn \u2014 Co-founder"
+    },
+    {
+      "id": "cloudflare.com/leadership/michelle-president",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Michelle Zatlyn \u2014 President",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Michelle Zatlyn",
+      "role": "President",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/en-gb/press/press-kit/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Michelle Zatlyn \u2014 President"
+    },
+    {
+      "id": "cloudflare.com/leadership/lee-founder",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Lee Holloway \u2014 Co-founder",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Lee Holloway",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/our-story/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Lee Holloway \u2014 Co-founder"
+    },
+    {
+      "id": "linear.app/overview/product-development",
+      "domain": "linear.app",
+      "field": "overview",
+      "fact": "Workspace for product development",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/",
+          "evidence_id": "215288daa568.e1",
+          "original_id": "09cb2bb2e3192423b91c2f7c7f88826888db0135f4b1a30d1503de18579757e6",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e2",
+          "original_id": "d0e0aa40942e6868226fd9e63468811fd2945ec7391740c1a75b4ff647d82e93",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Workspace for product development"
+    },
+    {
+      "id": "linear.app/overview/integrate",
+      "domain": "linear.app",
+      "field": "overview",
+      "fact": "API and developer integrations",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/contact",
+          "evidence_id": "215288daa568.e104",
+          "original_id": "f6d2b002fb9d4d17f43df8790951bbb4343422c4a839b7691cd57ab1ca10f434",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "API and developer integrations"
+    },
+    {
+      "id": "linear.app/audience/team",
+      "domain": "linear.app",
+      "field": "audience",
+      "fact": "Product development teams",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/customers",
+          "evidence_id": "215288daa568.e106",
+          "original_id": "8c56683e5eb53d586daa5ca3e28e1d4f2cdf21faee7d113eea4f73b30f7babb9",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e2",
+          "original_id": "d0e0aa40942e6868226fd9e63468811fd2945ec7391740c1a75b4ff647d82e93",
+          "source_date": null
+        },
+        {
+          "kind": "public_page",
+          "url": "https://linear.app/learn/intro-to-linear",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Product development teams"
+    },
+    {
+      "id": "linear.app/leadership/karri-founder",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Karri Saarinen \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Karri Saarinen",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e2",
+          "original_id": "d0e0aa40942e6868226fd9e63468811fd2945ec7391740c1a75b4ff647d82e93",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Karri Saarinen \u2014 Co-founder"
+    },
+    {
+      "id": "linear.app/leadership/karri-ceo",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Karri Saarinen \u2014 CEO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Karri Saarinen",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e2",
+          "original_id": "d0e0aa40942e6868226fd9e63468811fd2945ec7391740c1a75b4ff647d82e93",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Karri Saarinen \u2014 CEO"
+    },
+    {
+      "id": "linear.app/leadership/jori-founder",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Jori Lallo \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Jori Lallo",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e3",
+          "original_id": "36ad09decb45beea0c50b8fdf9a577726867205e721e9c18ba055a380b77fd7b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jori Lallo \u2014 Co-founder"
+    },
+    {
+      "id": "linear.app/leadership/jori-cpo",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Jori Lallo \u2014 CPO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Jori Lallo",
+      "role": "CPO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e3",
+          "original_id": "36ad09decb45beea0c50b8fdf9a577726867205e721e9c18ba055a380b77fd7b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jori Lallo \u2014 CPO"
+    },
+    {
+      "id": "linear.app/leadership/tuomas-founder",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Tuomas Artman \u2014 Co-founder",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Tuomas Artman",
+      "role": "Co-founder",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e4",
+          "original_id": "b3024853b5504f9623f713cd2fe2c5294640e85f6b4e67de324cd80dd436c43f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tuomas Artman \u2014 Co-founder"
+    },
+    {
+      "id": "linear.app/leadership/tuomas-cto",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Tuomas Artman \u2014 CTO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Tuomas Artman",
+      "role": "CTO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e4",
+          "original_id": "b3024853b5504f9623f713cd2fe2c5294640e85f6b4e67de324cd80dd436c43f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tuomas Artman \u2014 CTO"
+    },
+    {
+      "id": "linear.app/leadership/cristina-coo",
+      "domain": "linear.app",
+      "field": "leadership",
+      "fact": "Cristina Cordova \u2014 COO",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Cristina Cordova",
+      "role": "COO",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e5",
+          "original_id": "1405a06b96dbee8655ff005afbaee5fa7886be8c0b562e15a4c18bba3039e28f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Cristina Cordova \u2014 COO"
+    },
+    {
+      "id": "linear.app/linkedin/karri",
+      "domain": "linear.app",
+      "field": "linkedin",
+      "fact": "Karri Saarinen \u2014 https://www.linkedin.com/in/karrisaarinen/",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Karri Saarinen",
+      "profile_url": "https://www.linkedin.com/in/karrisaarinen/",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.p1",
+          "related_evidence_id": "215288daa568.e2",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e2",
+          "original_id": "d0e0aa40942e6868226fd9e63468811fd2945ec7391740c1a75b4ff647d82e93",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Karri Saarinen \u2014 https://www.linkedin.com/in/karrisaarinen/"
+    },
+    {
+      "id": "linear.app/linkedin/jori",
+      "domain": "linear.app",
+      "field": "linkedin",
+      "fact": "Jori Lallo \u2014 https://www.linkedin.com/in/jorilallo/",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Jori Lallo",
+      "profile_url": "https://www.linkedin.com/in/jorilallo/",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.p2",
+          "related_evidence_id": "215288daa568.e3",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e3",
+          "original_id": "36ad09decb45beea0c50b8fdf9a577726867205e721e9c18ba055a380b77fd7b",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jori Lallo \u2014 https://www.linkedin.com/in/jorilallo/"
+    },
+    {
+      "id": "linear.app/linkedin/tuomas",
+      "domain": "linear.app",
+      "field": "linkedin",
+      "fact": "Tuomas Artman \u2014 https://www.linkedin.com/in/tuomasartman/",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Tuomas Artman",
+      "profile_url": "https://www.linkedin.com/in/tuomasartman/",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.p3",
+          "related_evidence_id": "215288daa568.e4",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e4",
+          "original_id": "b3024853b5504f9623f713cd2fe2c5294640e85f6b4e67de324cd80dd436c43f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tuomas Artman \u2014 https://www.linkedin.com/in/tuomasartman/"
+    },
+    {
+      "id": "linear.app/linkedin/cristina",
+      "domain": "linear.app",
+      "field": "linkedin",
+      "fact": "Cristina Cordova \u2014 https://www.linkedin.com/in/cristinajcordova/",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "person": "Cristina Cordova",
+      "profile_url": "https://www.linkedin.com/in/cristinajcordova/",
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.p4",
+          "related_evidence_id": "215288daa568.e5",
+          "source_date": null
+        },
+        {
+          "kind": "capture",
+          "url": "https://linear.app/about",
+          "evidence_id": "215288daa568.e5",
+          "original_id": "1405a06b96dbee8655ff005afbaee5fa7886be8c0b562e15a4c18bba3039e28f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Cristina Cordova \u2014 https://www.linkedin.com/in/cristinajcordova/"
+    },
+    {
+      "id": "linear.app/overview/issues",
+      "domain": "linear.app",
+      "field": "overview",
+      "fact": "Track issues as units of work",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://linear.app/learn/intro-to-linear",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Track issues as units of work"
+    },
+    {
+      "id": "linear.app/overview/projects",
+      "domain": "linear.app",
+      "field": "overview",
+      "fact": "Group work into projects",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://linear.app/learn/intro-to-linear",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Group work into projects"
+    },
+    {
+      "id": "linear.app/email/general",
+      "domain": "linear.app",
+      "field": "email",
+      "fact": "hello@linear.app",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "hello@linear.app",
+      "contact_type": "general",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://linear.app/contact",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "hello@linear.app"
+    },
+    {
+      "id": "linear.app/email/support",
+      "domain": "linear.app",
+      "field": "email",
+      "fact": "support@linear.app",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "ambiguity": null,
+      "eligibility": "provisional",
+      "email": "support@linear.app",
+      "contact_type": "specialist",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://linear.app/contact/support",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "support@linear.app"
+    },
+    {
+      "id": "stripe.com/audience/platform",
+      "domain": "stripe.com",
+      "field": "audience",
+      "fact": "Vertical SaaS platforms",
+      "availability": "captured",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "sources": [
+        {
+          "kind": "capture",
+          "url": "https://stripe.com/in",
+          "evidence_id": "897f2f949f3b.e14",
+          "original_id": "cf578a54d9e33fa944ac4f2b3755266e94fced9d2b2775ef12be17aea1bf328f",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Vertical SaaS platforms"
+    },
+    {
+      "id": "stripe.com/leadership/will-president",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Will Gaybrick \u2014 President, Technology and Business",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Will Gaybrick",
+      "role": "President, Technology and Business",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Will Gaybrick \u2014 President, Technology and Business"
+    },
+    {
+      "id": "stripe.com/leadership/jeff-cmo",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Jeff Titterton \u2014 CMO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Jeff Titterton",
+      "role": "CMO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Jeff Titterton \u2014 CMO"
+    },
+    {
+      "id": "stripe.com/leadership/steffan-cfo",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Steffan Tomlinson \u2014 CFO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Steffan Tomlinson",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Steffan Tomlinson \u2014 CFO"
+    },
+    {
+      "id": "stripe.com/leadership/rob-chief-people",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Rob McIntosh \u2014 Chief People Officer",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Rob McIntosh",
+      "role": "Chief People Officer",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Rob McIntosh \u2014 Chief People Officer"
+    },
+    {
+      "id": "stripe.com/leadership/tyler-cro",
+      "domain": "stripe.com",
+      "field": "leadership",
+      "fact": "Tyler Bryson \u2014 CRO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Tyler Bryson",
+      "role": "CRO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://stripe.com/in/newsroom/information",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Tyler Bryson \u2014 CRO"
+    },
+    {
+      "id": "notion.com/leadership/ivan-ceo",
+      "domain": "notion.com",
+      "field": "leadership",
+      "fact": "Ivan Zhao \u2014 CEO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "ambiguous",
+      "ambiguity": "The dated byline confirms the historical title. Confirm currency with a dated executive roster.",
+      "person": "Ivan Zhao",
+      "role": "CEO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.notion.com/blog/behind-the-scenes-notion-ai",
+          "source_date": "2023-11-30"
+        }
+      ],
+      "evidence_summary": "Ivan Zhao \u2014 CEO"
+    },
+    {
+      "id": "cloudflare.com/leadership/thomas-cfo",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Thomas Seifert \u2014 CFO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "provisional",
+      "ambiguity": null,
+      "person": "Thomas Seifert",
+      "role": "CFO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/en-gb/press/press-kit/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Thomas Seifert \u2014 CFO"
+    },
+    {
+      "id": "cloudflare.com/leadership/michelle-coo",
+      "domain": "cloudflare.com",
+      "field": "leadership",
+      "fact": "Michelle Zatlyn \u2014 COO",
+      "availability": "website_only",
+      "annotation_status": "agent_reviewed_pending_human_confirmation",
+      "eligibility": "ambiguous",
+      "ambiguity": "This undated historical narrative conflicts with the current press kit, which lists President. Confirm which title applied at crawl time.",
+      "person": "Michelle Zatlyn",
+      "role": "COO",
+      "sources": [
+        {
+          "kind": "public_page",
+          "url": "https://www.cloudflare.com/our-story/",
+          "source_date": null
+        }
+      ],
+      "evidence_summary": "Michelle Zatlyn \u2014 COO"
+    }
+  ],
+  "provenance": "Source URLs, stable evidence IDs and normalized facts. Full excerpts remain in the local research archives."
+}
