@@ -733,6 +733,30 @@ class RenderedSite:
                 pass
             with _measure(self.component_seconds, "dom_extraction"):
                 rendered = await self._capture_dom(cdp, url, source, response.status)
+            if sum(len(block.text) for block in rendered.evidence) < 120:
+                try:
+                    with _measure(self.component_seconds, "dom_readiness"):
+                        await page.wait_for_function(
+                            """() => {
+                                const main = document.querySelector('main, [role="main"]');
+                                return main &&
+                                    !main.querySelector('[aria-busy="true"], [data-loading="true"]') &&
+                                    !main.matches('[aria-busy="true"], [data-loading="true"]') &&
+                                    main.innerText.trim().length >= 140;
+                            }""",
+                            timeout=min(700, self.timeout_ms),
+                        )
+                except BrowserTimeout:
+                    pass
+                else:
+                    with _measure(self.component_seconds, "dom_extraction"):
+                        refreshed = await self._capture_dom(
+                            cdp, url, source, response.status
+                        )
+                    if sum(len(block.text) for block in refreshed.evidence) > sum(
+                        len(block.text) for block in rendered.evidence
+                    ):
+                        rendered = refreshed
             if not rendered.evidence and not rendered.discovered_links:
                 raise PageFailure(
                     "empty_content",

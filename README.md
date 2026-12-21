@@ -22,6 +22,13 @@ If `.env` is absent, create it from `.env.example`. Set `GROQ_API_KEY` and
 `GROQ_FREE_PLAN_CONFIRMED=true` for a confirmed GroqCloud Free Plan account.
 Use an isolated output path to keep the audited sample intact.
 
+Set `TAVILY_API_KEY` and `TAVILY_FREE_PLAN_CONFIRMED=true` for optional profile
+lookup on a confirmed free account with pay-as-you-go disabled. After first-party
+leadership verification, the lookup can make one basic search per company for
+a missing personal profile. Search results stay in the run diagnostics.
+The public profile field still requires a first-party link tied to the person.
+See [profile lookup and diagnostics](PROFILE_SEARCH.md).
+
 ```powershell
 uv run python main.py --domains postman.com supabase.com vapi.ai --output artifacts/local_output.json
 uv run python main.py --benchmark-summary
@@ -79,7 +86,7 @@ The confidence score is weighted supported field coverage:
 Boolean terms contribute zero or one. The profile term is zero when the
 record has no accepted leaders.
 
-## Audited sample
+## Assignment samples
 
 [output.json](output.json) is the original audited three-company assignment
 execution (`run-3a1_gx9h`). It includes public evidence URLs, issue codes and
@@ -89,6 +96,32 @@ Supabase lacks a second supported overview sentence. Supabase and Vapi lack
 verified personal profiles. The earlier whole-claim audit counted **20/20**
 source-supported outputs. The atomic retrieval evaluation separately left two
 performance assertions unjudged.
+
+[submission.json](submission.json) is the unmodified official stabilization run
+(`run-3fzxl5uj`). It contains three schema-valid records, six overview sentences,
+eight public addresses, three verified leader identities and one first-party
+personal profile. The source audit found two audience errors. Postman returned
+a published adoption count as its audience, and Vapi combined a supported
+developer audience with fragments of product and setup copy. Supabase's audience
+was unresolved. Vapi's second overview repeats three capabilities and links
+them to its reported call volume without explicit support for that relationship.
+The final verifier includes offline-tested guards for these cases. The run was
+performed before those guards were added and there was one live execution in
+this cycle. A replay of that trace still recovered an irrelevant phrase from
+Vapi's event content alongside the supported developer audience.
+
+| Company | Source audit | Pages | Groq attempts | Tokens | Time | Tavily credits | Additional cost |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Postman | Two distinct descriptions, two emails, CEO/co-founder and LinkedIn. Audience field contained adoption data. | 5 | 1 | 3,454 | 14.99 s | 0 | $0 |
+| Supabase | Two descriptions, five emails, CEO/co-founder. Audience and personal profile unresolved. | 6 | 2 | 3,153 | 11.48 s | 1 | $0 |
+| Vapi | Product identity, support email and CEO. Audience contained unsupported text and the second overview was repetitive. | 6 | 2 | 4,398 | 59.16 s | 1 | $0 |
+| Total | 33 supported atomic claims, two audience errors, one unresolved factual relationship and four duplicate atoms. | 17 | 5 | 11,005 | 88.15 s | 2 | $0 |
+
+The two Tavily responses returned possible personal URLs for Supabase and Vapi.
+Neither response provided adequate role and organization corroboration. The
+Postman profile came from its first-party press biography. Total Groq waiting
+was 47.75 seconds. Cost is based on the configured Free Plan, the confirmed
+Tavily Researcher allowance and reported response credits.
 
 ## Retrieval evaluation
 
@@ -109,6 +142,26 @@ outside the saved crawl.
 | Original five-company blind run | 17 / 1 / 47 | 94.4% / 26.6% / 41.5% | 20.0% |
 | Corrected offline replay | 40 / 0 / 24 | 100% / 62.5% / 76.9% | 47.1% |
 | Fresh cross-industry holdout | 6 / 0 / 14 | 100% / 30.0% / 46.2% | 7.2% |
+
+The following rows reuse the frozen three-domain reference denominators of
+52 captured facts and 55 bounded website facts. Replay starts from archived
+proposals and captures, with zero browser, Groq or Tavily requests.
+
+| Assignment comparison | Captured TP / FP / FN | Captured P / R / F1 | Website TP / FP / FN | Website P / R / F1 |
+|---|---:|---:|---:|---:|
+| Published V1 sample | 35 / 0 / 17 | 100% / 67.3% / 80.5% | 35 / 0 / 20 | 100% / 63.6% / 77.8% |
+| Frozen code on archived proposals | 34 / 0 / 18 | 100% / 65.4% / 79.1% | 34 / 0 / 21 | 100% / 61.8% / 76.4% |
+| Stabilized code on the same proposals | 36 / 0 / 16 | 100% / 69.2% / 81.8% | 36 / 0 / 19 | 100% / 65.5% / 79.1% |
+| One fresh stabilization run | 30 / 2 / 22 | 93.8% / 57.7% / 71.4% | 30 / 2 / 25 | 93.8% / 54.5% / 69.0% |
+
+The offline replay retained the proposed Postman agent context and testing
+facts and recovered Supabase's open-source description. The fresh run gained
+the open-source description and lost six previously judged facts, including
+the Postman and Supabase developer audiences and three Vapi platform facts.
+It had four unjudged predictions, including three supported facts outside
+the reference set. Website content, model responses and proposed citations
+can vary between runs. The complete candidate rankings and raw prompts for
+the frozen published sample were unavailable to this replay.
 
 The corrected offline replay reused development evidence. The fresh holdout
 ran once on companies in manufacturing, medical technology, retail,
@@ -142,7 +195,7 @@ browser, inference and other work, and is an arithmetic residual.
 
 The holdout took **50.61 s**, attempted 15 distinct pages, retrieved 12
 snapshots and used three Groq requests and 6,034 tokens. All three provider
-wait counters were zero. V1 used **zero search requests**. The documented
+wait counters were zero. The historical V1 runs used **zero search requests**. The documented
 runs used the Free Plan with **$0 additional spend**.
 
 </details>
@@ -159,7 +212,7 @@ relationships in two evidence conditions.
 | Context preserved | 2 | 0 | 3 | 0 |
 
 This fixture diagnostic measures the effect of attribution context. The
-offline suite contains **238 tests** covering guarded navigation, renderer
+release suite contains **258 offline tests** covering guarded navigation, renderer
 fixtures, scope boundaries, extraction, attribution, retries, recovery,
 and metric arithmetic.
 
@@ -183,12 +236,14 @@ Use `--benchmark-summary RUN_ID` for a saved local run. The
 measurements and source references. Raw browser captures, raw inference
 records and private environment files stay in the local workspace.
 
-## Limits and motivation for V2
+## Limits
 
 Access denials, blocked third-party assets, sparse rendered pages and
 first-party routes absent from the link frontier can leave records empty.
 The browser respects those access restrictions. The holdout shows that
 improving verification alone cannot recover sources the browser never
-reached. Search-first discovery is a way to surface more candidate pages
-within the content-page budget while retaining the same evidence and
-verification requirements.
+reached. In the archived assignment ledger, three misses were attributed to
+discovery or access, six to model omission, one to verification and ten to
+unknown stages. The confidence score estimates supported field coverage.
+It is sensitive to verifier mistakes and cannot serve as a calibrated
+probability of accuracy.

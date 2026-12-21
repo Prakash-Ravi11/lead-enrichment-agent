@@ -390,15 +390,30 @@ def test_valid_sdk_structured_extraction_and_prompt_isolation(prepared, monkeypa
         " ",
     ],
 )
-def test_overview_requires_two_separately_supported_sentences(prepared, text):
+def test_invalid_first_overview_sentence_preserves_second(prepared, text):
     draft = draft_for(prepared)
     draft["overview"]["first"]["text"] = text
     result = resolve(draft, prepared)
-    assert result.overview is None
-    assert {issue.code for issue in result.issues} == {
-        "invalid_text",
-        "incomplete_overview",
-    }
+    assert result.overview.first is None
+    assert result.overview.second.text == draft["overview"]["second"]["text"]
+    assert {issue.code for issue in result.issues} == {"invalid_text"}
+
+
+@pytest.mark.parametrize("second", [None, "duplicate", "bad_citation"])
+def test_missing_or_invalid_second_overview_sentence_preserves_first(prepared, second):
+    draft = draft_for(prepared)
+    first = draft["overview"]["first"]
+    if second == "duplicate":
+        draft["overview"]["second"] = first
+    elif second == "bad_citation":
+        draft["overview"]["second"]["evidence_ids"] = ["unknown"]
+    else:
+        draft["overview"]["second"] = None
+    result = resolve(draft, prepared)
+    assert result.overview.first.text == first["text"]
+    assert result.overview.first.evidence_ids == first["evidence_ids"]
+    assert result.overview.second is None
+    assert {issue.field for issue in result.issues} == {"overview.second"}
 
 
 def test_nullable_optional_values_and_empty_collections(prepared):
@@ -491,6 +506,28 @@ def test_genuine_employee_is_accepted_and_deduplicated(prepared):
     assert [(item.name, item.title) for item in result.leadership] == [
         ("River Gray", "Chief Technology Officer")
     ]
+
+
+@pytest.mark.parametrize(
+    ("affiliation", "expected"),
+    [("at Example", True), ("of Example Inc.", True), ("at Example Analytics", False)],
+)
+def test_normalizes_only_the_target_organization(prepared, affiliation, expected):
+    draft = draft_for(prepared)
+    draft["leadership"][0]["title"] = f"Chief Technology Officer {affiliation}"
+    result = resolve(draft, prepared)
+    assert [leader.title for leader in result.leadership] == (
+        ["Chief Technology Officer"] if expected else []
+    )
+
+
+def test_direct_audience_survives_mixed_internal_team_citations(prepared):
+    draft = draft_for(prepared)
+    claim = draft["target_audience"]
+    direct_ids = list(claim["evidence_ids"])
+    claim["evidence_ids"].append(source_id(prepared, "team"))
+    result = resolve(draft, prepared)
+    assert result.target_audience.evidence_ids == direct_ids
 
 
 def test_internal_team_is_not_evidence_of_the_target_audience(prepared):

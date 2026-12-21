@@ -87,18 +87,39 @@ def test_recovers_the_actual_audience_instead_of_software_objects_or_own_staff(s
     assert replay(saved).target_audience.text == "Cultural institutions of all sizes"
 
 
-def test_cited_adoption_count_does_not_fill_intended_audience(saved):
+@pytest.mark.parametrize(
+    "adoption",
+    [
+        "More than 2 million customers use Example.",
+        "Used by more than 2 million users.",
+        "Trusted by 2,000+ customers.",
+    ],
+)
+def test_cited_adoption_count_does_not_fill_intended_audience(saved, adoption):
     record, crawl, ids = saved
     record.evidence = []
     crawl.pages[0].evidence[
         2
-    ].text = "More than 2 million customers use Example. The service is designed for independent surveyors."
+    ].text = f"{adoption} The service is designed for independent surveyors."
     record.target_audience = SupportedTextClaim(
-        text="More than 2 million customers use Example.",
+        text=adoption,
         evidence_ids=[ids["audience"]],
     )
     assert verify_domain(record, crawl).target_audience is None
     assert replay(saved).target_audience.text == "Independent surveyors"
+
+
+def test_recovery_ignores_possessed_product_objects_and_setup_controls(saved):
+    record, crawl, _ = saved
+    record.evidence = []
+    source = crawl.pages[0].evidence[2]
+    source.text = (
+        "One platform for all your chat agents. "
+        "Built for developers, ready for business. "
+        "Tools for your team (or Add from the menu)."
+    )
+    record.target_audience = None
+    assert replay(saved).target_audience.text == "Developers"
 
 
 @pytest.mark.parametrize(

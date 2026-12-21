@@ -31,6 +31,7 @@ from extract import (
 )
 from extraction_evidence import StrictModel
 from groq_provider import FREE_MODELS, GroqProvider, ProviderFailure
+from profile_search import lookup
 from recovery import RecoveredDomain, RecoverySettings, RecoveryUsage, recover_domain
 from verify import (
     EmailCategory,
@@ -117,6 +118,7 @@ class DomainTrace(StrictModel):
     recovery_evidence: DomainResult
     recovery: RecoveredDomain
     benchmark: Benchmark
+    profile_search: dict | None = None
 
 
 def _public_record(
@@ -340,6 +342,7 @@ async def enrich_domains(
     api_key: str,
     confirmed: bool,
     provider_name: str,
+    search_key: str = "",
     headed: bool = False,
     persist: Callable[[list[CompanyRecord], DomainTrace], None],
 ) -> list[CompanyRecord]:
@@ -467,6 +470,12 @@ async def enrich_domains(
                 provider = None
             elapsed = round(monotonic() - start, 6)
             record = _public_record(crawl, additional, recovered, elapsed)
+            lookup_start = monotonic()
+            search = await lookup(record, search_key, deadline)
+            search["seconds"] = round(monotonic() - lookup_start, 4)
+            if search_key:
+                elapsed = round(monotonic() - start, 6)
+                record = _public_record(crawl, additional, recovered, elapsed)
             records.append(record)
             initial_rejections = _rejected(initial_verified)
             final_rejections = (
@@ -483,6 +492,7 @@ async def enrich_domains(
             persist(
                 records,
                 DomainTrace(
+                    profile_search=search,
                     initial_crawl=crawl,
                     initial_extraction=initial,
                     initial_verification=initial_verified,

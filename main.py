@@ -150,7 +150,7 @@ def _run_fresh(
         if not 0 <= reserve <= 2:
             raise ValueError
         recovery = RecoverySettings(
-            max_pages=min(2, int(value("RECOVERY_MAX_PAGES", "3"))),
+            max_pages=int(value("RECOVERY_MAX_PAGES", "2")),
             max_requests=int(value("RECOVERY_MAX_ATTEMPTS", "2")),
             deadline_seconds=float(
                 value("RECOVERY_DEADLINE_SECONDS", str(crawl.deadline_seconds))
@@ -173,6 +173,11 @@ def _run_fresh(
     print(f"Run diagnostics: {BENCHMARK_ROOT / run_dir.name}", flush=True)
     benchmark = []
     key, confirmed = _groq_credentials(value)
+    search_key = (
+        value("TAVILY_API_KEY", "").strip()
+        if value("TAVILY_FREE_PLAN_CONFIRMED", "false").strip().lower() == "true"
+        else ""
+    )
     provider_name = value("LLM_PROVIDER", "groq").strip()
     metadata = {
         "schema_version": 1,
@@ -232,6 +237,7 @@ def _run_fresh(
                 api_key=key,
                 confirmed=confirmed,
                 provider_name=provider_name,
+                search_key=search_key,
                 headed=args.headed,
                 persist=persist,
             )

@@ -276,6 +276,25 @@ def test_overview_rejects_paraphrase_that_adds_to_same_capability(saved):
     ]
 
 
+def test_overview_scale_tail_does_not_make_repeated_capabilities_distinct(saved):
+    record, crawl, ids = saved
+    record.evidence = []
+    first = "Example provides workflow automation with alerting, tracing and routing."
+    second = "It offers alerting, tracing and routing to scale thousands of requests."
+    crawl.pages[0].evidence[0].text = f"{first} {second}"
+    for slot, text in (("first", first), ("second", second)):
+        setattr(
+            record.overview,
+            slot,
+            SupportedTextClaim(text=text, evidence_ids=[ids["description"]]),
+        )
+    result = verify_domain(record, crawl)
+    assert result.overview.first and result.overview.second is None
+    assert checked(result, "overview.second").reason_codes == [
+        "repetitive_overview_sentence"
+    ]
+
+
 def test_overview_recognizes_exact_company_domain_as_subject(saved):
     record, crawl, _ = saved
     record.overview.first.text = (

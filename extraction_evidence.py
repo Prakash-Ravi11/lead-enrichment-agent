@@ -64,7 +64,8 @@ _INTENDED_USERS = re.compile(
     re.I,
 )
 _AUDIENCE_OBJECT = re.compile(
-    r"^(?:(?:your|its|our)\s+(?:apps?|applications?|infrastructure|data|workflows?)|(?:the\s+)?next era)\b",
+    r"^(?:(?:all\s+)?(?:your|its|our)\s+(?:apps?|applications?|infrastructure|data|workflows?|"
+    r"(?:voice|chat|AI)\s+agents?)|(?:the\s+)?next era)\b",
     re.I,
 )
 _AUDIENCE_ACTIVITY = re.compile(
@@ -128,7 +129,19 @@ def _valid_audience(audience: str) -> bool:
             or (first.endswith("ing") and not occupation)
             or audience.casefold().endswith("ing")
             or first
-            in {"this", "that", "more", "less", "use", "we", "you", "it", "they"}
+            in {
+                "this",
+                "that",
+                "more",
+                "less",
+                "ready",
+                "use",
+                "we",
+                "you",
+                "it",
+                "they",
+            }
+            or audience.count("(") != audience.count(")")
             or describes_use_instead_of_users(audience)
             or not re.search(r"[a-zA-Z]", audience)
             or len(audience.split()) > 12
@@ -316,12 +329,17 @@ def _relevance(reference: EvidenceReference) -> dict[str, int]:
         )
     )
     product += 3 * bool(not path or re.match(r"(?:product|platform|solutions)", path))
-    audience = 11 * bool(
-        audience_context(reference)
-        or re.search(
-            r"\b(?:for (?:builders|developers|teams|startups|enterprises|businesses|companies|organizations)|intended for|built for|from small businesses|ideal for|designed for|organizations of all kinds)\b",
-            body,
-            re.I,
+    explicit_audience = audience_context(reference)
+    audience = (
+        17
+        if explicit_audience
+        else 11
+        * bool(
+            re.search(
+                r"\b(?:for (?:builders|developers|teams|startups|enterprises|businesses|companies|organizations)|intended for|built for|from small businesses|ideal for|designed for|organizations of all kinds)\b",
+                body,
+                re.I,
+            )
         )
     )
     audience += 4 * bool(
@@ -584,6 +602,7 @@ def select_evidence(domain: DomainResult, max_chars: int) -> PreparedEvidence:
             elif (
                 len(ref.text) < 35
                 and fields["team"] < 20
+                and fields["audience"] < 17
                 and fields["contact"] < 19
                 and ref.attribution_context != "investor"
             ):

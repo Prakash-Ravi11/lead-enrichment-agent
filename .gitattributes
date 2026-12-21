@@ -1,4 +1,5 @@
 # Preserve the audited sample and byte-level V1 source fingerprint on checkout.
 /output.json -text whitespace=cr-at-eol
+/submission.json -text whitespace=cr-at-eol
 /extract.py -text whitespace=cr-at-eol
 /recovery.py -text whitespace=cr-at-eol

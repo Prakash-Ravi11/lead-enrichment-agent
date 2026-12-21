@@ -226,7 +226,13 @@ def _terms(value: str) -> set[str]:
 
 
 def _repeated_overview(first: str, second: str) -> bool:
-    a, b = _terms(first), _terms(second)
+    scale_tail = (
+        r"\s+to scale (?:up to )?(?:thousands|millions|billions) of [\w -]+[.!?]?$"
+    )
+    a, b = (
+        _terms(re.sub(scale_tail, "", sentence, flags=re.I))
+        for sentence in (first, second)
+    )
     shared = len(a & b)
     return shared / max(1, len(a | b)) >= 0.85 or (
         shared >= 3 and shared / min(len(a), len(b)) >= 0.8
@@ -247,12 +253,23 @@ def _numbers(value: str):
         )
         unit = match["unit"] or ""
         direction = (match["direction"] or "").strip(" -")
+        # Keep the counted object attached to a lower-bound count (e.g. 50+ stores).
+        suffix = value[match.end() :]
+        lower_bound = re.match(r"\s*\+", suffix)
+        counted = (
+            re.match(
+                r"\s*(?:built[-‑ ]in\s+)?([a-z][\w-]*)", suffix[lower_bound.end() :]
+            )
+            if lower_bound
+            else None
+        )
         yield (
             (
                 quantity,
+                counted[1] if counted else None,
                 match["currency"],
                 _UNITS.get(unit, unit),
-                _RELATIONS.get(direction, "exact"),
+                _RELATIONS.get(direction, "ge" if lower_bound else "exact"),
             ),
             _terms(value[max(0, match.start() - 40) : match.end() + 55]),
         )
@@ -468,10 +485,14 @@ def _verify_text(field: str, claim: SupportedTextClaim, corpus: _Corpus) -> Clai
     if (not audience and not _one_sentence(claim.text)) or not _terms(claim.text):
         return result("unsupported", ["not_a_meaningful_sentence"], refs)
     if audience:
+        if claim.text.count("(") != claim.text.count(")"):
+            return result("needs_review", ["malformed_audience_segment"], refs)
         if describes_use_instead_of_users(claim.text):
             return result("needs_review", ["capability_not_intended_audience"], refs)
         if re.match(
-            r"^(?:(?:more|fewer|less) than |over |about )?\d[\d,.]*(?:\s+(?:million|billion|thousand))?\s+",
+            r"^(?:(?:(?:used|trusted|adopted|chosen) by|serves|has)\s+)?"
+            r"(?:(?:more|fewer|less) than |over |about )?\d[\d,.]*"
+            r"(?:\s+(?:million|billion|thousand))?\+?\s+",
             claim.text,
             re.I,
         ):
@@ -667,6 +688,20 @@ def _verify_overview(
     field: str, claim: SupportedTextClaim, corpus: _Corpus
 ) -> ClaimCheck:
     original = _verify_text(field, claim, corpus)
+    if "uncorroborated_product_outcome" in original.reason_codes:
+        neutral = re.sub(
+            r"\s+faster(?: and|,)?\s+with (?:higher|greater|better) (?:speed|accuracy|precision)[.!]?$",
+            ".",
+            claim.text,
+            flags=re.I,
+        )
+        if neutral != claim.text:
+            reduced = _verify_text(
+                field, claim.model_copy(update={"text": neutral}), corpus
+            )
+            if reduced.status == "supported":
+                reduced.reason_codes.append("supported_without_performance_tail")
+                return reduced
     refs, error = corpus.resolve(claim.evidence_ids)
     clauses = _CLAUSE_BOUNDARY.split(claim.text.rstrip(".!?"))
     if error or "uncorroborated_company_subject" in original.reason_codes:
@@ -1276,15 +1311,21 @@ def _profile_witness(
     anchor_names_owner = re.search(
         rf"(?<!\w){re.escape(name.split()[0])}(?!\w)", anchor, re.I
     )
+    same_biography = any(
+        ref.source_url == witness.source_url
+        and ref.heading_hierarchy == witness.heading_hierarchy
+        and not ref.attribution_context
+        for role_id in role_ids
+        if (ref := corpus.prepared.sources.get(role_id))
+    )
     links = {link.url for link in witness.links if personal_linkedin(link.url)}
     if (
         (
             anchor_names_owner
             or (
-                witness.context_kind == "card"
-                and witness.id in role_ids
+                same_biography
                 and re.fullmatch(
-                    r"(?:view\s+)?(?:personal\s+)?linkedin(?:\s+profile)?",
+                    r"(?:(?:view\s+)?(?:personal\s+)?linkedin(?:\s+profile)?)?",
                     anchor.strip(),
                     re.I,
                 )
